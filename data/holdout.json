@@ -1,0 +1,901 @@
+[
+ {
+  "text": "We are GoldenCorp, looking for a Cloud Architect. The role is fully remote. Stack: Rust, Kafka, FastAPI. Location: Lyon. We offer EUR 64k annually.",
+  "gold": {
+   "title": "Cloud Architect",
+   "company": "GoldenCorp",
+   "location": "Lyon",
+   "remote": "remote",
+   "salary": "EUR 64k",
+   "skills": [
+    "Rust",
+    "Kafka",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "Join SwiftMind as a Technical Writer (remote-first). Day to day: AWS, PyTorch, Python. The team sits in Porto.",
+  "gold": {
+   "title": "Technical Writer",
+   "company": "SwiftMind",
+   "location": "Porto",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "AWS",
+    "PyTorch",
+    "Python"
+   ]
+  }
+ },
+ {
+  "text": "We are RedStack, looking for a Platform Engineer. The role is hybrid (office in Lyon). Stack: PyTorch, Go, Linux, Kafka. Location: Lyon. Pay range EUR 42k-53k.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "RedStack",
+   "location": "Lyon",
+   "remote": "hybrid",
+   "salary": "EUR 42k-53k",
+   "skills": [
+    "PyTorch",
+    "Go",
+    "Linux",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "RedBase is hiring a Solutions Engineer in Hamburg. This is hybrid (office in Hamburg). You will use FastAPI, Redis, Go, React. Compensation EUR 89k.",
+  "gold": {
+   "title": "Solutions Engineer",
+   "company": "RedBase",
+   "location": "Hamburg",
+   "remote": "hybrid",
+   "salary": "EUR 89k",
+   "skills": [
+    "FastAPI",
+    "Redis",
+    "Go",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "We are OpenLine, looking for a Platform Engineer. The role is hybrid (office in Lyon). Stack: FastAPI, PyTorch. Location: Lyon. Salary: EUR 31k per year.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "OpenLine",
+   "location": "Lyon",
+   "remote": "hybrid",
+   "salary": "EUR 31k",
+   "skills": [
+    "FastAPI",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "Cloud Architect wanted at FreeFlow. Work hybrid, based in Hamburg. Must know CI/CD, React, PyTorch.",
+  "gold": {
+   "title": "Cloud Architect",
+   "company": "FreeFlow",
+   "location": "Hamburg",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "CI/CD",
+    "React",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "Join PrimeBase as a Release Manager (on-site in Porto). Day to day: Rust, FastAPI. The team sits in Porto.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "PrimeBase",
+   "location": "Porto",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Rust",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "Join FreeHub as a Technical Writer (hybrid, based in Tallinn). Day to day: Docker, PyTorch, Linux, Terraform. The team sits in Tallinn. Pay range EUR 88k-105k.",
+  "gold": {
+   "title": "Technical Writer",
+   "company": "FreeHub",
+   "location": "Tallinn",
+   "remote": "hybrid",
+   "salary": "EUR 88k-105k",
+   "skills": [
+    "Docker",
+    "PyTorch",
+    "Linux",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "AI Researcher wanted at GoldenStack. Work on-site in Tallinn. Must know PyTorch, FastAPI. Salary: EUR 65k per year.",
+  "gold": {
+   "title": "AI Researcher",
+   "company": "GoldenStack",
+   "location": "Tallinn",
+   "remote": "onsite",
+   "salary": "EUR 65k",
+   "skills": [
+    "PyTorch",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "Platform Engineer wanted at FreeCorp. Work hybrid, based in Lyon. Must know Git, CI/CD. We offer EUR 78k annually.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "FreeCorp",
+   "location": "Lyon",
+   "remote": "hybrid",
+   "salary": "EUR 78k",
+   "skills": [
+    "Git",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "OpenMind is hiring a Release Manager in Porto. This is a hybrid role in Porto. You will use TypeScript, Spark, Terraform.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "OpenMind",
+   "location": "Porto",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "TypeScript",
+    "Spark",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "Join NextFlow as a Platform Engineer (on-site in Lyon). Day to day: FastAPI, React, Spark, Kubernetes. The team sits in Lyon.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "NextFlow",
+   "location": "Lyon",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "FastAPI",
+    "React",
+    "Spark",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "Join NovaHub as a Release Manager (hybrid, based in Hamburg). Day to day: Kubernetes, FastAPI, React. The team sits in Hamburg. Pay range EUR 77k-83k.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "NovaHub",
+   "location": "Hamburg",
+   "remote": "hybrid",
+   "salary": "EUR 77k-83k",
+   "skills": [
+    "Kubernetes",
+    "FastAPI",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "We are SilverLine, looking for a AI Researcher. The role is a hybrid role in Hamburg. Stack: React, Python. Location: Hamburg. Compensation EUR 83k.",
+  "gold": {
+   "title": "AI Researcher",
+   "company": "SilverLine",
+   "location": "Hamburg",
+   "remote": "hybrid",
+   "salary": "EUR 83k",
+   "skills": [
+    "React",
+    "Python"
+   ]
+  }
+ },
+ {
+  "text": "Join BrightLine as a Platform Engineer (a hybrid role in Hamburg). Day to day: React, Go. The team sits in Hamburg.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "BrightLine",
+   "location": "Hamburg",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "React",
+    "Go"
+   ]
+  }
+ },
+ {
+  "text": "Cloud Architect wanted at ClearHub. Work a hybrid role in Lyon. Must know Terraform, GraphQL, Kubernetes. Salary: EUR 56k per year.",
+  "gold": {
+   "title": "Cloud Architect",
+   "company": "ClearHub",
+   "location": "Lyon",
+   "remote": "hybrid",
+   "salary": "EUR 56k",
+   "skills": [
+    "Terraform",
+    "GraphQL",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Release Manager, SilverCorp, Oslo. Hybrid (office in oslo). Skills needed: Spark, Python.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "SilverCorp",
+   "location": "Oslo",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Spark",
+    "Python"
+   ]
+  }
+ },
+ {
+  "text": "We are ClearBase, looking for a Cloud Architect. The role is from our office in Brussels. Stack: PyTorch, CI/CD. Location: Brussels.",
+  "gold": {
+   "title": "Cloud Architect",
+   "company": "ClearBase",
+   "location": "Brussels",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "PyTorch",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "Technical Writer wanted at GoldenFlow. Work on site in Porto. Must know Kafka, PyTorch, TypeScript, AWS.",
+  "gold": {
+   "title": "Technical Writer",
+   "company": "GoldenFlow",
+   "location": "Porto",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Kafka",
+    "PyTorch",
+    "TypeScript",
+    "AWS"
+   ]
+  }
+ },
+ {
+  "text": "PrimeCorp is hiring a Platform Engineer in Tallinn. This is 100% remote. You will use SQL, Go, FastAPI. Salary: EUR 83k per year.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "PrimeCorp",
+   "location": "Tallinn",
+   "remote": "remote",
+   "salary": "EUR 83k",
+   "skills": [
+    "SQL",
+    "Go",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: AI Researcher, BoldLine, Tallinn. Hybrid, based in tallinn. Skills needed: CI/CD, FastAPI.",
+  "gold": {
+   "title": "AI Researcher",
+   "company": "BoldLine",
+   "location": "Tallinn",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "CI/CD",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "Technical Writer wanted at NovaStack. Work fully remote. Must know FastAPI, Terraform.",
+  "gold": {
+   "title": "Technical Writer",
+   "company": "NovaStack",
+   "location": "Brussels",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "FastAPI",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "We are PeakCorp, looking for a Cloud Architect. The role is remote-first. Stack: Go, Python, GraphQL. Location: Porto.",
+  "gold": {
+   "title": "Cloud Architect",
+   "company": "PeakCorp",
+   "location": "Porto",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Go",
+    "Python",
+    "GraphQL"
+   ]
+  }
+ },
+ {
+  "text": "NovaFlow is hiring a Platform Engineer in Lyon. This is fully remote. You will use Kubernetes, Git. Salary: EUR 82k per year.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "NovaFlow",
+   "location": "Lyon",
+   "remote": "remote",
+   "salary": "EUR 82k",
+   "skills": [
+    "Kubernetes",
+    "Git"
+   ]
+  }
+ },
+ {
+  "text": "PrimeMind is hiring a Platform Engineer in Oslo. This is 100% remote. You will use Go, Terraform, Spark. Pay range EUR 85k-93k.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "PrimeMind",
+   "location": "Oslo",
+   "remote": "remote",
+   "salary": "EUR 85k-93k",
+   "skills": [
+    "Go",
+    "Terraform",
+    "Spark"
+   ]
+  }
+ },
+ {
+  "text": "We are BrightHub, looking for a Release Manager. The role is 100% remote. Stack: Kubernetes, GraphQL, CI/CD. Location: Brussels. Pay range EUR 38k-50k.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "BrightHub",
+   "location": "Brussels",
+   "remote": "remote",
+   "salary": "EUR 38k-50k",
+   "skills": [
+    "Kubernetes",
+    "GraphQL",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "NextPoint is hiring a AI Researcher in Porto. This is remote-first. You will use PostgreSQL, Go, SQL, Redis.",
+  "gold": {
+   "title": "AI Researcher",
+   "company": "NextPoint",
+   "location": "Porto",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "PostgreSQL",
+    "Go",
+    "SQL",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "OpenStack is hiring a Release Manager in Lyon. This is hybrid (office in Lyon). You will use CI/CD, Linux, Redis.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "OpenStack",
+   "location": "Lyon",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "CI/CD",
+    "Linux",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Solutions Engineer, TrueBase, Hamburg. From our office in hamburg. Skills needed: Python, FastAPI, Kubernetes, Go. Pay range EUR 50k-68k.",
+  "gold": {
+   "title": "Solutions Engineer",
+   "company": "TrueBase",
+   "location": "Hamburg",
+   "remote": "onsite",
+   "salary": "EUR 50k-68k",
+   "skills": [
+    "Python",
+    "FastAPI",
+    "Kubernetes",
+    "Go"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: AI Researcher, NovaFlow, Brussels. A hybrid role in brussels. Skills needed: SQL, GraphQL, CI/CD, PyTorch.",
+  "gold": {
+   "title": "AI Researcher",
+   "company": "NovaFlow",
+   "location": "Brussels",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "SQL",
+    "GraphQL",
+    "CI/CD",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "BrightCorp is hiring a Technical Writer in Porto. This is hybrid, based in Porto. You will use Python, PostgreSQL, Terraform, SQL. Pay range EUR 49k-65k.",
+  "gold": {
+   "title": "Technical Writer",
+   "company": "BrightCorp",
+   "location": "Porto",
+   "remote": "hybrid",
+   "salary": "EUR 49k-65k",
+   "skills": [
+    "Python",
+    "PostgreSQL",
+    "Terraform",
+    "SQL"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Platform Engineer, BlueMind, Brussels. 100% remote. Skills needed: Spark, Kubernetes. We offer EUR 86k annually.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "BlueMind",
+   "location": "Brussels",
+   "remote": "remote",
+   "salary": "EUR 86k",
+   "skills": [
+    "Spark",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: AI Researcher, ClearMind, Tallinn. On site in tallinn. Skills needed: Git, Spark, Terraform, Redis. We offer EUR 75k annually.",
+  "gold": {
+   "title": "AI Researcher",
+   "company": "ClearMind",
+   "location": "Tallinn",
+   "remote": "onsite",
+   "salary": "EUR 75k",
+   "skills": [
+    "Git",
+    "Spark",
+    "Terraform",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "Release Manager wanted at ClearLine. Work on-site in Hamburg. Must know Terraform, AWS, Go. Salary: EUR 67k per year.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "ClearLine",
+   "location": "Hamburg",
+   "remote": "onsite",
+   "salary": "EUR 67k",
+   "skills": [
+    "Terraform",
+    "AWS",
+    "Go"
+   ]
+  }
+ },
+ {
+  "text": "GoldenFlow is hiring a Cloud Architect in Oslo. This is a hybrid role in Oslo. You will use Git, AWS, GraphQL.",
+  "gold": {
+   "title": "Cloud Architect",
+   "company": "GoldenFlow",
+   "location": "Oslo",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Git",
+    "AWS",
+    "GraphQL"
+   ]
+  }
+ },
+ {
+  "text": "Solutions Engineer wanted at OpenLine. Work remote-first. Must know FastAPI, Kubernetes, Go. We offer EUR 73k annually.",
+  "gold": {
+   "title": "Solutions Engineer",
+   "company": "OpenLine",
+   "location": "Porto",
+   "remote": "remote",
+   "salary": "EUR 73k",
+   "skills": [
+    "FastAPI",
+    "Kubernetes",
+    "Go"
+   ]
+  }
+ },
+ {
+  "text": "OpenBase is hiring a Solutions Engineer in Lyon. This is 100% remote. You will use Go, Kubernetes, Kafka. We offer EUR 70k annually.",
+  "gold": {
+   "title": "Solutions Engineer",
+   "company": "OpenBase",
+   "location": "Lyon",
+   "remote": "remote",
+   "salary": "EUR 70k",
+   "skills": [
+    "Go",
+    "Kubernetes",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "Technical Writer wanted at NovaPoint. Work from our office in Oslo. Must know CI/CD, React, PostgreSQL.",
+  "gold": {
+   "title": "Technical Writer",
+   "company": "NovaPoint",
+   "location": "Oslo",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "CI/CD",
+    "React",
+    "PostgreSQL"
+   ]
+  }
+ },
+ {
+  "text": "GreenPoint is hiring a Release Manager in Tallinn. This is a hybrid role in Tallinn. You will use FastAPI, Git, GraphQL, Redis. Compensation EUR 68k.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "GreenPoint",
+   "location": "Tallinn",
+   "remote": "hybrid",
+   "salary": "EUR 68k",
+   "skills": [
+    "FastAPI",
+    "Git",
+    "GraphQL",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Release Manager, FreePoint, Hamburg. On site in hamburg. Skills needed: React, PostgreSQL, Redis. Compensation EUR 35k.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "FreePoint",
+   "location": "Hamburg",
+   "remote": "onsite",
+   "salary": "EUR 35k",
+   "skills": [
+    "React",
+    "PostgreSQL",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "AI Researcher wanted at SwiftStack. Work on-site in Brussels. Must know PyTorch, CI/CD.",
+  "gold": {
+   "title": "AI Researcher",
+   "company": "SwiftStack",
+   "location": "Brussels",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "PyTorch",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "ClearPoint is hiring a Technical Writer in Oslo. This is 100% remote. You will use Redis, Spark, FastAPI. We offer EUR 73k annually.",
+  "gold": {
+   "title": "Technical Writer",
+   "company": "ClearPoint",
+   "location": "Oslo",
+   "remote": "remote",
+   "salary": "EUR 73k",
+   "skills": [
+    "Redis",
+    "Spark",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "Join RedFlow as a Platform Engineer (hybrid (office in Brussels)). Day to day: Rust, CI/CD, React. The team sits in Brussels.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "RedFlow",
+   "location": "Brussels",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Rust",
+    "CI/CD",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "We are FreePoint, looking for a Release Manager. The role is remote-first. Stack: Go, Docker, TypeScript, FastAPI. Location: Oslo.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "FreePoint",
+   "location": "Oslo",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Go",
+    "Docker",
+    "TypeScript",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "We are GreenMind, looking for a Solutions Engineer. The role is remote-first. Stack: TypeScript, Go, Git, CI/CD. Location: Hamburg. We offer EUR 87k annually.",
+  "gold": {
+   "title": "Solutions Engineer",
+   "company": "GreenMind",
+   "location": "Hamburg",
+   "remote": "remote",
+   "salary": "EUR 87k",
+   "skills": [
+    "TypeScript",
+    "Go",
+    "Git",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "Join BlueHub as a Cloud Architect (100% remote). Day to day: SQL, PostgreSQL, Python, Rust. The team sits in Oslo. Compensation EUR 74k.",
+  "gold": {
+   "title": "Cloud Architect",
+   "company": "BlueHub",
+   "location": "Oslo",
+   "remote": "remote",
+   "salary": "EUR 74k",
+   "skills": [
+    "SQL",
+    "PostgreSQL",
+    "Python",
+    "Rust"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Solutions Engineer, GreenCorp, Porto. On-site in porto. Skills needed: Rust, CI/CD, PyTorch.",
+  "gold": {
+   "title": "Solutions Engineer",
+   "company": "GreenCorp",
+   "location": "Porto",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Rust",
+    "CI/CD",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Release Manager, SilverFlow, Oslo. On-site in oslo. Skills needed: Go, GraphQL. Pay range EUR 36k-43k.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "SilverFlow",
+   "location": "Oslo",
+   "remote": "onsite",
+   "salary": "EUR 36k-43k",
+   "skills": [
+    "Go",
+    "GraphQL"
+   ]
+  }
+ },
+ {
+  "text": "We are FreeLine, looking for a Technical Writer. The role is on site in Brussels. Stack: CI/CD, Linux. Location: Brussels. Compensation EUR 45k.",
+  "gold": {
+   "title": "Technical Writer",
+   "company": "FreeLine",
+   "location": "Brussels",
+   "remote": "onsite",
+   "salary": "EUR 45k",
+   "skills": [
+    "CI/CD",
+    "Linux"
+   ]
+  }
+ },
+ {
+  "text": "BlueMind is hiring a Solutions Engineer in Porto. This is fully remote. You will use AWS, Spark, Redis.",
+  "gold": {
+   "title": "Solutions Engineer",
+   "company": "BlueMind",
+   "location": "Porto",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "AWS",
+    "Spark",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "Technical Writer wanted at NextCorp. Work on-site in Lyon. Must know TypeScript, CI/CD.",
+  "gold": {
+   "title": "Technical Writer",
+   "company": "NextCorp",
+   "location": "Lyon",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "TypeScript",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "Cloud Architect wanted at NovaLine. Work remote-first. Must know Docker, Terraform, Redis. We offer EUR 67k annually.",
+  "gold": {
+   "title": "Cloud Architect",
+   "company": "NovaLine",
+   "location": "Brussels",
+   "remote": "remote",
+   "salary": "EUR 67k",
+   "skills": [
+    "Docker",
+    "Terraform",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Platform Engineer, PeakLine, Lyon. On-site in lyon. Skills needed: FastAPI, Redis. We offer EUR 86k annually.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "PeakLine",
+   "location": "Lyon",
+   "remote": "onsite",
+   "salary": "EUR 86k",
+   "skills": [
+    "FastAPI",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "Cloud Architect wanted at OpenHub. Work a hybrid role in Oslo. Must know Docker, Kubernetes, PostgreSQL.",
+  "gold": {
+   "title": "Cloud Architect",
+   "company": "OpenHub",
+   "location": "Oslo",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Docker",
+    "Kubernetes",
+    "PostgreSQL"
+   ]
+  }
+ },
+ {
+  "text": "We are SwiftPoint, looking for a AI Researcher. The role is a hybrid role in Brussels. Stack: PostgreSQL, SQL. Location: Brussels. Pay range EUR 31k-46k.",
+  "gold": {
+   "title": "AI Researcher",
+   "company": "SwiftPoint",
+   "location": "Brussels",
+   "remote": "hybrid",
+   "salary": "EUR 31k-46k",
+   "skills": [
+    "PostgreSQL",
+    "SQL"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: AI Researcher, SilverHub, Hamburg. Fully remote. Skills needed: Spark, GraphQL, Terraform, TypeScript. We offer EUR 43k annually.",
+  "gold": {
+   "title": "AI Researcher",
+   "company": "SilverHub",
+   "location": "Hamburg",
+   "remote": "remote",
+   "salary": "EUR 43k",
+   "skills": [
+    "Spark",
+    "GraphQL",
+    "Terraform",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Release Manager, PrimeMind, Oslo. On-site in oslo. Skills needed: React, PyTorch, Spark. We offer EUR 53k annually.",
+  "gold": {
+   "title": "Release Manager",
+   "company": "PrimeMind",
+   "location": "Oslo",
+   "remote": "onsite",
+   "salary": "EUR 53k",
+   "skills": [
+    "React",
+    "PyTorch",
+    "Spark"
+   ]
+  }
+ },
+ {
+  "text": "We are PrimeBase, looking for a Platform Engineer. The role is fully remote. Stack: PyTorch, Redis, Python, React. Location: Tallinn. Pay range EUR 54k-61k.",
+  "gold": {
+   "title": "Platform Engineer",
+   "company": "PrimeBase",
+   "location": "Tallinn",
+   "remote": "remote",
+   "salary": "EUR 54k-61k",
+   "skills": [
+    "PyTorch",
+    "Redis",
+    "Python",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "Solutions Engineer wanted at TrueFlow. Work on site in Porto. Must know Go, Git, AWS. Pay range EUR 49k-56k.",
+  "gold": {
+   "title": "Solutions Engineer",
+   "company": "TrueFlow",
+   "location": "Porto",
+   "remote": "onsite",
+   "salary": "EUR 49k-56k",
+   "skills": [
+    "Go",
+    "Git",
+    "AWS"
+   ]
+  }
+ },
+ {
+  "text": "SilverPoint is hiring a Cloud Architect in Hamburg. This is a hybrid role in Hamburg. You will use React, PyTorch, TypeScript, Python. We offer EUR 81k annually.",
+  "gold": {
+   "title": "Cloud Architect",
+   "company": "SilverPoint",
+   "location": "Hamburg",
+   "remote": "hybrid",
+   "salary": "EUR 81k",
+   "skills": [
+    "React",
+    "PyTorch",
+    "TypeScript",
+    "Python"
+   ]
+  }
+ }
+]

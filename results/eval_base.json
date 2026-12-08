@@ -1,0 +1,977 @@
+{
+ "metrics": {
+  "n": 60,
+  "json_parse_rate": 0.35,
+  "schema_valid_rate": 0.1833,
+  "acc_title": 0.1333,
+  "acc_company": 0.1667,
+  "acc_location": 0.1833,
+  "acc_remote": 0.05,
+  "acc_salary": 0.0,
+  "acc_skills": 0.106,
+  "acc_mean": 0.1066,
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "adapter": "none"
+ },
+ "rows": [
+  {
+   "text": "We are GoldenCorp, looking for a Cloud Architect. The role is fully remote. Stack: Rust, Kafka, FastAPI. Location: Lyon. We offer EUR 64k annually.",
+   "output": "{\n  \"title\": \"Cloud Architect\",\n  \"company\": \"GoldenCorp\",\n  \"location\": \"Lyon\",\n  \"remote\": true,\n  \"salary\": \"$64,000\",\n  \"skills\": [\"Rust\", \"Kafka\", \"FastAPI\"],\n  \"stack\": \"Rust, Kafka, FastAPI\"\n}",
+   "gold": {
+    "title": "Cloud Architect",
+    "company": "GoldenCorp",
+    "location": "Lyon",
+    "remote": "remote",
+    "salary": "EUR 64k",
+    "skills": [
+     "Rust",
+     "Kafka",
+     "FastAPI"
+    ]
+   }
+  },
+  {
+   "text": "Join SwiftMind as a Technical Writer (remote-first). Day to day: AWS, PyTorch, Python. The team sits in Porto.",
+   "output": "I'm thrilled to be joining the team at SwiftMind, a leading AI-powered development platform in Porto, Portugal. As a technical writer, I've had the opportunity to work on a wide range of projects, from building custom applications to developing AI-powered tools.\n\nMy current role at SwiftMind is focused on building and deploying AI-powered applications using the popular AWS platform. I've worked on a variety of projects, including building a custom AI-powered chatbot for a small retail company, deploying a machine learning model for a large-scale financial service, and developing a neural",
+   "gold": {
+    "title": "Technical Writer",
+    "company": "SwiftMind",
+    "location": "Porto",
+    "remote": "remote",
+    "salary": null,
+    "skills": [
+     "AWS",
+     "PyTorch",
+     "Python"
+    ]
+   }
+  },
+  {
+   "text": "We are RedStack, looking for a Platform Engineer. The role is hybrid (office in Lyon). Stack: PyTorch, Go, Linux, Kafka. Location: Lyon. Pay range EUR 42k-53k.",
+   "output": "{\n  \"title\": \"Platform Engineer\",\n  \"company\": \"RedStack\",\n  \"location\": \"Lyon\",\n  \"remote\": \"onsite\",\n  \"salary\": \"\u20ac42,000\",\n  \"skills\": [\"Python\", \"Go\", \"Kafka\"]\n}",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "RedStack",
+    "location": "Lyon",
+    "remote": "hybrid",
+    "salary": "EUR 42k-53k",
+    "skills": [
+     "PyTorch",
+     "Go",
+     "Linux",
+     "Kafka"
+    ]
+   }
+  },
+  {
+   "text": "RedBase is hiring a Solutions Engineer in Hamburg. This is hybrid (office in Hamburg). You will use FastAPI, Redis, Go, React. Compensation EUR 89k.",
+   "output": "{\n  \"title\": \"Solutions Engineer in Hamburg\",\n  \"company\": \"Hamburg\",\n  \"location\": \"Hamburg\",\n  \"remote\": true,\n  \"salary\": \"89,000 EUR\",\n  \"skills\": [\"JavaScript\", \"Node.js\", \"React\", \"Redis\", \"Go\", \"React.js\", \"Redis.js\", \"Redis.kafka\", \"Redis.hadoop\", \"Redis.redis\", \"Redis.redis-cli\", \"Redis.redis-client\",",
+   "gold": {
+    "title": "Solutions Engineer",
+    "company": "RedBase",
+    "location": "Hamburg",
+    "remote": "hybrid",
+    "salary": "EUR 89k",
+    "skills": [
+     "FastAPI",
+     "Redis",
+     "Go",
+     "React"
+    ]
+   }
+  },
+  {
+   "text": "We are OpenLine, looking for a Platform Engineer. The role is hybrid (office in Lyon). Stack: FastAPI, PyTorch. Location: Lyon. Salary: EUR 31k per year.",
+   "output": "{\n  \"title\": \"Platform Engineer\",\n  \"company\": \"FastAPI\",\n  \"location\": \"Lyon\",\n  \"remote\": \"onsite\",\n  \"salary\": \"\u20ac31,000\",\n  \"skills\": [\"Python\", \"NLP\", \"Machine Learning\"]\n}",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "OpenLine",
+    "location": "Lyon",
+    "remote": "hybrid",
+    "salary": "EUR 31k",
+    "skills": [
+     "FastAPI",
+     "PyTorch"
+    ]
+   }
+  },
+  {
+   "text": "Cloud Architect wanted at FreeFlow. Work hybrid, based in Hamburg. Must know CI/CD, React, PyTorch.",
+   "output": "Here's a JSON object with the job posting:\n\n```json\n{\n  \"title\": \"Cloud Architect\",\n  \"company\": \"FreeFlow\",\n  \"location\": \"Hamburg\",\n  \"remote\": \"onsite\",\n  \"salary\": \"$500,000\",\n  \"skills\": [\n    \"React\",\n    \"PyTorch\",\n    \"Codecademy\",\n    \"GitHub\",\n    \"GitHub-S3\",\n    \"GitHub-S3-Podcast\"\n  ]\n}\n```\n\nThis",
+   "gold": {
+    "title": "Cloud Architect",
+    "company": "FreeFlow",
+    "location": "Hamburg",
+    "remote": "hybrid",
+    "salary": null,
+    "skills": [
+     "CI/CD",
+     "React",
+     "PyTorch"
+    ]
+   }
+  },
+  {
+   "text": "Join PrimeBase as a Release Manager (on-site in Porto). Day to day: Rust, FastAPI. The team sits in Porto.",
+   "output": "Here's a JSON object with keys:\n\n```json\n{\n  \"title\": \"Rust on-site\",\n  \"company\": \"Rust on-site\",\n  \"location\": \"Porto\",\n  \"remote\": \"on-site\",\n  \"salary\": \"100000\",\n  \"skills\": [\"Rust\", \"FasterAPI\", \"Rust\", \"FasterAPI\", \"FasterAPI\", \"FasterAPI\", \"FasterAPI\", \"FasterAPI\", \"FasterAPI\", \"FasterAPI\", \"F",
+   "gold": {
+    "title": "Release Manager",
+    "company": "PrimeBase",
+    "location": "Porto",
+    "remote": "onsite",
+    "salary": null,
+    "skills": [
+     "Rust",
+     "FastAPI"
+    ]
+   }
+  },
+  {
+   "text": "Join FreeHub as a Technical Writer (hybrid, based in Tallinn). Day to day: Docker, PyTorch, Linux, Terraform. The team sits in Tallinn. Pay range EUR 88k-105k.",
+   "output": "JSON Object:\n\n```json\n{\n  \"title\": \"Technical Writer\",\n  \"company\": \"Tallinn\",\n  \"location\": \"Tallinn\",\n  \"remote\": \"on-site\",\n  \"salary\": \"105k\",\n  \"skills\": [\"Docker\", \"Pandas\", \"Keras\", \"TensorFlow\"]\n}\n```\n\nThis JSON object represents a technical writer in Tallinn, representing a team of developers, engineers, and technical writers. The team is based in Tallinn, and the pay is EUR 88",
+   "gold": {
+    "title": "Technical Writer",
+    "company": "FreeHub",
+    "location": "Tallinn",
+    "remote": "hybrid",
+    "salary": "EUR 88k-105k",
+    "skills": [
+     "Docker",
+     "PyTorch",
+     "Linux",
+     "Terraform"
+    ]
+   }
+  },
+  {
+   "text": "AI Researcher wanted at GoldenStack. Work on-site in Tallinn. Must know PyTorch, FastAPI. Salary: EUR 65k per year.",
+   "output": "Here's a JSON object with the required information:\n\n```python\n{\n    \"title\": \"AI Researcher\",\n    \"company\": \"GoldenStack\",\n    \"location\": \"Tallinn\",\n    \"remote\": \"on-site\",\n    \"salary\": \"65,000 EUR\",\n    \"skills\": [\"Python\", \"SQL\", \"Machine Learning\", \"Data Science\", \"Machine Learning\", \"Data Visualization\", \"Machine Learning\", \"Data Science\", \"Machine Learning\", \"Data Science\", \"Machine Learning\", \"Data Science\", \"Machine Learning\", \"Machine",
+   "gold": {
+    "title": "AI Researcher",
+    "company": "GoldenStack",
+    "location": "Tallinn",
+    "remote": "onsite",
+    "salary": "EUR 65k",
+    "skills": [
+     "PyTorch",
+     "FastAPI"
+    ]
+   }
+  },
+  {
+   "text": "Platform Engineer wanted at FreeCorp. Work hybrid, based in Lyon. Must know Git, CI/CD. We offer EUR 78k annually.",
+   "output": "Here's a JSON object with the job posting:\n\n```json\n{\n  \"title\": \"Platform Engineer\",\n  \"company\": \"FreeCorp\",\n  \"location\": \"Lyon\",\n  \"remote\": \"onsite\",\n  \"salary\": \"\u20ac78,000\",\n  \"skills\": [\"Git\", \"CI/CD\"],\n}\n```\n\nThis job posting includes the following information:\n\n- `title`: \"Platform Engineer\"\n- `company`: \"FreeCorp\"\n- `location`: \"Lyon\"",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "FreeCorp",
+    "location": "Lyon",
+    "remote": "hybrid",
+    "salary": "EUR 78k",
+    "skills": [
+     "Git",
+     "CI/CD"
+    ]
+   }
+  },
+  {
+   "text": "OpenMind is hiring a Release Manager in Porto. This is a hybrid role in Porto. You will use TypeScript, Spark, Terraform.",
+   "output": "Here's an example of how you can create a Release Manager in Porto using OpenMind:\n\n```typescript\nimport { createReleaseManager } from 'openmind';\n\nconst createReleaseManager = createReleaseManager('OpenMind', 'porto', 'hybrid', 'remote', '100000000000000000000000000000000000000000000000000000000",
+   "gold": {
+    "title": "Release Manager",
+    "company": "OpenMind",
+    "location": "Porto",
+    "remote": "hybrid",
+    "salary": null,
+    "skills": [
+     "TypeScript",
+     "Spark",
+     "Terraform"
+    ]
+   }
+  },
+  {
+   "text": "Join NextFlow as a Platform Engineer (on-site in Lyon). Day to day: FastAPI, React, Spark, Kubernetes. The team sits in Lyon.",
+   "output": "I'm excited to join NextFlow as a Platform Engineer in Lyon. I've been working on the FastAPI API for a while now, and I'm looking forward to contributing to the team's ongoing projects.\n\nI've been working on the FastAPI API for a while now, and I've been able to build a lot of the infrastructure and tools that enable FastAPI to work well. I've also been involved in the development of the FastAPI API documentation, which is a great way to stay up-to-date with the latest features and best practices.\n\nI'm looking",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "NextFlow",
+    "location": "Lyon",
+    "remote": "onsite",
+    "salary": null,
+    "skills": [
+     "FastAPI",
+     "React",
+     "Spark",
+     "Kubernetes"
+    ]
+   }
+  },
+  {
+   "text": "Join NovaHub as a Release Manager (hybrid, based in Hamburg). Day to day: Kubernetes, FastAPI, React. The team sits in Hamburg. Pay range EUR 77k-83k.",
+   "output": "{\n  \"job_title\": \"Release Manager\",\n  \"company\": \"NovaHub\",\n  \"location\": \"Hamburg\",\n  \"remote\": \"Hybrid\",\n  \"salary\": \"\u20ac77,000\",\n  \"skills\": [\n    \"Kubernetes\",\n    \"FastAPI\",\n    \"React\"\n  ]\n}",
+   "gold": {
+    "title": "Release Manager",
+    "company": "NovaHub",
+    "location": "Hamburg",
+    "remote": "hybrid",
+    "salary": "EUR 77k-83k",
+    "skills": [
+     "Kubernetes",
+     "FastAPI",
+     "React"
+    ]
+   }
+  },
+  {
+   "text": "We are SilverLine, looking for a AI Researcher. The role is a hybrid role in Hamburg. Stack: React, Python. Location: Hamburg. Compensation EUR 83k.",
+   "output": "JSON Object:\n\n```json\n{\n  \"title\": \"Hybrid Role in Hamburg\",\n  \"company\": \"SilverLine\",\n  \"location\": \"Hamburg\",\n  \"salary\": \"83,000 EUR\",\n  \"skills\": [\n    \"React\",\n    \"Python\"\n  ]\n}\n```\n\nThis JSON object represents the job posting for a Researcher in the Hybrid Role in Hamburg. The title, company, location, and salary are all JSON objects with keys: `title`, `company`, `location`, `salary`, and `",
+   "gold": {
+    "title": "AI Researcher",
+    "company": "SilverLine",
+    "location": "Hamburg",
+    "remote": "hybrid",
+    "salary": "EUR 83k",
+    "skills": [
+     "React",
+     "Python"
+    ]
+   }
+  },
+  {
+   "text": "Join BrightLine as a Platform Engineer (a hybrid role in Hamburg). Day to day: React, Go. The team sits in Hamburg.",
+   "output": "I'm a Platform Engineer in Hamburg, a role that combines the best of both worlds. I'm a native of Hamburg, born and raised, and I've spent the last decade working on various projects in the tech industry. I'm passionate about building high-quality, scalable, and maintainable software solutions that meet the needs of our clients.\n\nMy day starts early, around 6:00 AM, with a quick breakfast in the city. I spend a few hours reviewing the latest releases of our flagship platform, which is a popular choice for our clients. I then head to the",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "BrightLine",
+    "location": "Hamburg",
+    "remote": "hybrid",
+    "salary": null,
+    "skills": [
+     "React",
+     "Go"
+    ]
+   }
+  },
+  {
+   "text": "Cloud Architect wanted at ClearHub. Work a hybrid role in Lyon. Must know Terraform, GraphQL, Kubernetes. Salary: EUR 56k per year.",
+   "output": "Here's a JSON object with the required information for a Cloud Architect role in Lyon:\n\n```json\n{\n  \"title\": \"Cloud Architect\",\n  \"company\": \"Lyon\",\n  \"location\": \"Lyon\",\n  \"remote\": true,\n  \"salary\": \"56,000 EUR\",\n  \"skills\": [\"GraphQL\", \"Kubernetes\"],\n  \"experience\": 2,\n  \"years\": 1,\n  \"years_of_experience\": 1,\n  \"years_of_experience_before_hire\": 1,",
+   "gold": {
+    "title": "Cloud Architect",
+    "company": "ClearHub",
+    "location": "Lyon",
+    "remote": "hybrid",
+    "salary": "EUR 56k",
+    "skills": [
+     "Terraform",
+     "GraphQL",
+     "Kubernetes"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: Release Manager, SilverCorp, Oslo. Hybrid (office in oslo). Skills needed: Spark, Python.",
+   "output": "{\n  \"title\": \"Hiring\",\n  \"company\": \"SilverCorp\",\n  \"location\": \"Oslo\",\n  \"remote\": true,\n  \"salary\": \"$500,000\",\n  \"skills\": [\"Spark\", \"Python\"],\n}",
+   "gold": {
+    "title": "Release Manager",
+    "company": "SilverCorp",
+    "location": "Oslo",
+    "remote": "hybrid",
+    "salary": null,
+    "skills": [
+     "Spark",
+     "Python"
+    ]
+   }
+  },
+  {
+   "text": "We are ClearBase, looking for a Cloud Architect. The role is from our office in Brussels. Stack: PyTorch, CI/CD. Location: Brussels.",
+   "output": "JSON object:\n\n```json\n{\n  \"title\": \"Cloud Architect\",\n  \"company\": \"ClearBase\",\n  \"location\": \"Brussels\",\n  \"remote\": \"onsite\",\n  \"salary\": \"$500,000\",\n  \"skills\": [\"Python\", \"C++\", \"SQL\", \"Machine Learning\", \"Cloud Computing\", \"Cloud Platform\", \"Cloud Storage\", \"Cloud Networking\", \"Cloud Migration\", \"Cloud Infrastructure\", \"Cloud Management\", \"Cloud Security\", \"Cloud Platform\", \"Cloud Platform\", \"Cloud Platform\", \"Cloud",
+   "gold": {
+    "title": "Cloud Architect",
+    "company": "ClearBase",
+    "location": "Brussels",
+    "remote": "onsite",
+    "salary": null,
+    "skills": [
+     "PyTorch",
+     "CI/CD"
+    ]
+   }
+  },
+  {
+   "text": "Technical Writer wanted at GoldenFlow. Work on site in Porto. Must know Kafka, PyTorch, TypeScript, AWS.",
+   "output": "Here's a JSON object with the job posting:\n\n```json\n{\n  \"title\": \"Technical Writer\",\n  \"company\": \"GoldenFlow\",\n  \"location\": \"Porto\",\n  \"remote\": \"onsite\",\n  \"salary\": \"$100,000\",\n  \"skills\": [\n    \"Python\",\n    \"JavaScript\",\n    \"Node.js\",\n    \"AWS\",\n    \"Kafka\",\n    \"TypeScript\",\n    \"AWS Lambda\"\n  ]\n}\n```\n\nThis job posting includes the following requirements:\n",
+   "gold": {
+    "title": "Technical Writer",
+    "company": "GoldenFlow",
+    "location": "Porto",
+    "remote": "onsite",
+    "salary": null,
+    "skills": [
+     "Kafka",
+     "PyTorch",
+     "TypeScript",
+     "AWS"
+    ]
+   }
+  },
+  {
+   "text": "PrimeCorp is hiring a Platform Engineer in Tallinn. This is 100% remote. You will use SQL, Go, FastAPI. Salary: EUR 83k per year.",
+   "output": "Here is the JSON object with keys:\n\n```json\n{\n  \"title\": \"Platform Engineer\",\n  \"company\": \"PrimeCorp\",\n  \"location\": \"Tallinn\",\n  \"remote\": true,\n  \"salary\": \"83,000 EUR\",\n  \"skills\": [\"Python\", \"SQL\", \"FastAPI\"]\n}\n```\n\nI used the following Go code to create the JSON object:\n\n```go\npackage main\n\nimport (\n    \"fmt\"\n    \"json\"\n    \"os\"\n)\n\n",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "PrimeCorp",
+    "location": "Tallinn",
+    "remote": "remote",
+    "salary": "EUR 83k",
+    "skills": [
+     "SQL",
+     "Go",
+     "FastAPI"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: AI Researcher, BoldLine, Tallinn. Hybrid, based in tallinn. Skills needed: CI/CD, FastAPI.",
+   "output": "{\n  \"title\": \"AI Researcher, BoldLine, Tallinn\",\n  \"company\": \"AI Researcher, BoldLine, Tallinn\",\n  \"location\": \"Tallinn\",\n  \"remote\": \"Tallinn\",\n  \"salary\": \"$100,000\",\n  \"skills\": [\n    \"CI/CD\",\n    \"FastAPI\"\n  ]\n}",
+   "gold": {
+    "title": "AI Researcher",
+    "company": "BoldLine",
+    "location": "Tallinn",
+    "remote": "hybrid",
+    "salary": null,
+    "skills": [
+     "CI/CD",
+     "FastAPI"
+    ]
+   }
+  },
+  {
+   "text": "Technical Writer wanted at NovaStack. Work fully remote. Must know FastAPI, Terraform.",
+   "output": "Here's a JSON object with keys:\n\n```json\n{\n  \"title\": \"Technical Writer\",\n  \"company\": \"NovaStack\",\n  \"location\": \"New York\",\n  \"remote\": true,\n  \"salary\": \"$100,000\",\n  \"skills\": [\"Python\", \"R\", \"SQL\"],\n  \"fastapi\": true,\n  \"terraform\": true,\n}\n```\n\nThis JSON object is a sample of a job posting for a technical writer at NovaStack. It includes the following keys:\n\n",
+   "gold": {
+    "title": "Technical Writer",
+    "company": "NovaStack",
+    "location": "Brussels",
+    "remote": "remote",
+    "salary": null,
+    "skills": [
+     "FastAPI",
+     "Terraform"
+    ]
+   }
+  },
+  {
+   "text": "We are PeakCorp, looking for a Cloud Architect. The role is remote-first. Stack: Go, Python, GraphQL. Location: Porto.",
+   "output": "{\n  \"title\": \"Cloud Architect\",\n  \"company\": \"PeakCorp\",\n  \"location\": \"Porto\",\n  \"remote\": true,\n  \"salary\": \"$500,000\",\n  \"skills\": [\"GraphQL\", \"Python\", \"Go\", \"SQL\"],\n  \"skills\": [\"SQL\", \"Python\", \"Go\", \"GraphQL\"],\n  \"skills_list\": [\"SQL\", \"Python\", \"Go\", \"GraphQL\"],\n  \"location_list\": [\"Porto\", \"Porto\", \"Porto\", \"Port",
+   "gold": {
+    "title": "Cloud Architect",
+    "company": "PeakCorp",
+    "location": "Porto",
+    "remote": "remote",
+    "salary": null,
+    "skills": [
+     "Go",
+     "Python",
+     "GraphQL"
+    ]
+   }
+  },
+  {
+   "text": "NovaFlow is hiring a Platform Engineer in Lyon. This is fully remote. You will use Kubernetes, Git. Salary: EUR 82k per year.",
+   "output": "Here is the JSON object with the job posting:\n\n```json\n{\n  \"title\": \"Platform Engineer in Lyon\",\n  \"company\": \"NovaFlow\",\n  \"location\": \"Lyon\",\n  \"remote\": true,\n  \"salary\": \"\u20ac82,000 per year\",\n}\n```\n\nI have used Kubernetes, Git, and a list of strings to create the job posting. I have also added a list of strings to the job posting, which is a good practice to include in a job posting.",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "NovaFlow",
+    "location": "Lyon",
+    "remote": "remote",
+    "salary": "EUR 82k",
+    "skills": [
+     "Kubernetes",
+     "Git"
+    ]
+   }
+  },
+  {
+   "text": "PrimeMind is hiring a Platform Engineer in Oslo. This is 100% remote. You will use Go, Terraform, Spark. Pay range EUR 85k-93k.",
+   "output": "```go\npackage main\n\nimport (\n    \"fmt\"\n    \"github.com/primemind/prime\"\n    \"github.com/primemind/prime/api/api\"\n    \"github.com/primemind/prime/api/api/api/v1\"\n    \"github.com/primemind/prime/api/api/v1/api/v1\"\n)\n\ntype PlatformEngineer struct {\n    PlatformEngineer *prime.Engineer\n}\n\nfunc (engineer *PrimeEngineer) getEngineer() *Prime",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "PrimeMind",
+    "location": "Oslo",
+    "remote": "remote",
+    "salary": "EUR 85k-93k",
+    "skills": [
+     "Go",
+     "Terraform",
+     "Spark"
+    ]
+   }
+  },
+  {
+   "text": "We are BrightHub, looking for a Release Manager. The role is 100% remote. Stack: Kubernetes, GraphQL, CI/CD. Location: Brussels. Pay range EUR 38k-50k.",
+   "output": "{\n  \"job_title\": \"Release Manager\",\n  \"company\": \"BrightHub\",\n  \"location\": \"Bruges\",\n  \"remote\": true,\n  \"salary\": \"100000\",\n  \"skills\": [\"GraphQL\", \"CI/CD\", \"AWS\", \"AWS Lambda\", \"AWS Elastic Beanstalk\", \"AWS Lambda\", \"AWS Elastic Beanstalk\", \"AWS Lambda\", \"AWS Elastic Beanstalk\", \"AWS Lambda\", \"AWS Elastic Beanstalk\", \"AWS Lambda\", \"AWS Elastic",
+   "gold": {
+    "title": "Release Manager",
+    "company": "BrightHub",
+    "location": "Brussels",
+    "remote": "remote",
+    "salary": "EUR 38k-50k",
+    "skills": [
+     "Kubernetes",
+     "GraphQL",
+     "CI/CD"
+    ]
+   }
+  },
+  {
+   "text": "NextPoint is hiring a AI Researcher in Porto. This is remote-first. You will use PostgreSQL, Go, SQL, Redis.",
+   "output": "Here's a JSON object with keys:\n\n```json\n{\n    \"title\": \"AI Researcher\",\n    \"company\": \"Porto\",\n    \"location\": \"Porto\",\n    \"remote\": \"onsite\",\n    \"salary\": \"$100,000\",\n    \"skills\": [\"SQL\", \"Python\", \"R\"],\n    \"remote_skills\": [\"Python\", \"R\"],\n}\n```\n\nYou can use the following Go code to create the JSON object:\n\n```go\npackage main\n\nimport (\n    \"fmt\"",
+   "gold": {
+    "title": "AI Researcher",
+    "company": "NextPoint",
+    "location": "Porto",
+    "remote": "remote",
+    "salary": null,
+    "skills": [
+     "PostgreSQL",
+     "Go",
+     "SQL",
+     "Redis"
+    ]
+   }
+  },
+  {
+   "text": "OpenStack is hiring a Release Manager in Lyon. This is hybrid (office in Lyon). You will use CI/CD, Linux, Redis.",
+   "output": "Here is the JSON object with keys:\n\n```json\n{\n  \"title\": \"Release Manager\",\n  \"company\": \"OpenStack\",\n  \"location\": \"Lyon\",\n  \"remote\": \"onsite\",\n  \"salary\": \"$100,000\",\n  \"skills\": [\"Linux\", \"Redis\"]\n}\n```\n\nThis is a sample JSON object, but you can modify it to suit your needs.",
+   "gold": {
+    "title": "Release Manager",
+    "company": "OpenStack",
+    "location": "Lyon",
+    "remote": "hybrid",
+    "salary": null,
+    "skills": [
+     "CI/CD",
+     "Linux",
+     "Redis"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: Solutions Engineer, TrueBase, Hamburg. From our office in hamburg. Skills needed: Python, FastAPI, Kubernetes, Go. Pay range EUR 50k-68k.",
+   "output": "{\n  \"title\": \"Solutions Engineer\",\n  \"company\": \"TrueBase\",\n  \"location\": \"Hamburg\",\n  \"remote\": \"onsite\",\n  \"salary\": \"50,000\",\n  \"skills\": [\"Python\", \"FastAPI\", \"Kubernetes\", \"Go\"]\n}",
+   "gold": {
+    "title": "Solutions Engineer",
+    "company": "TrueBase",
+    "location": "Hamburg",
+    "remote": "onsite",
+    "salary": "EUR 50k-68k",
+    "skills": [
+     "Python",
+     "FastAPI",
+     "Kubernetes",
+     "Go"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: AI Researcher, NovaFlow, Brussels. A hybrid role in brussels. Skills needed: SQL, GraphQL, CI/CD, PyTorch.",
+   "output": "{\n  \"title\": \"AI Researcher, NovaFlow, Brussels\",\n  \"company\": \"NovaFlow\",\n  \"location\": \"Brussels\",\n  \"remote\": \"onsite\",\n  \"salary\": \"$100,000\",\n  \"skills\": [\n    \"SQL\",\n    \"GraphQL\",\n    \"CI/CD\",\n    \"PyTorch\n  ]\n}",
+   "gold": {
+    "title": "AI Researcher",
+    "company": "NovaFlow",
+    "location": "Brussels",
+    "remote": "hybrid",
+    "salary": null,
+    "skills": [
+     "SQL",
+     "GraphQL",
+     "CI/CD",
+     "PyTorch"
+    ]
+   }
+  },
+  {
+   "text": "BrightCorp is hiring a Technical Writer in Porto. This is hybrid, based in Porto. You will use Python, PostgreSQL, Terraform, SQL. Pay range EUR 49k-65k.",
+   "output": "```python\nimport pandas as pd\nfrom sqlalchemy import create_engine\nfrom sqlalchemy.ext.declarative import declarative_base\nfrom sqlalchemy.orm import sessionmaker\n\n# Load the data\ndf = pd.read_csv('data.csv')\n\n# Create the engine\nengine = create_engine('postgresql://' + 'postgresql://' + 'username' + ':' + 'password' + ':' + 'host' + ':' + 'dbname' + ':' + 'user' + ':' + 'password')\n",
+   "gold": {
+    "title": "Technical Writer",
+    "company": "BrightCorp",
+    "location": "Porto",
+    "remote": "hybrid",
+    "salary": "EUR 49k-65k",
+    "skills": [
+     "Python",
+     "PostgreSQL",
+     "Terraform",
+     "SQL"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: Platform Engineer, BlueMind, Brussels. 100% remote. Skills needed: Spark, Kubernetes. We offer EUR 86k annually.",
+   "output": "{\n  \"title\": \"Platform Engineer, BlueMind, Brussels\",\n  \"company\": \"BlueMind\",\n  \"location\": \"Bruges\",\n  \"remote\": true,\n  \"salary\": \"\u20ac86,000\",\n  \"skills\": [\n    \"Spark\",\n    \"Kubernetes\"\n  ]\n}",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "BlueMind",
+    "location": "Brussels",
+    "remote": "remote",
+    "salary": "EUR 86k",
+    "skills": [
+     "Spark",
+     "Kubernetes"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: AI Researcher, ClearMind, Tallinn. On site in tallinn. Skills needed: Git, Spark, Terraform, Redis. We offer EUR 75k annually.",
+   "output": "{\n  \"title\": \"AI Researcher, ClearMind, Tallinn\",\n  \"company\": \"ClearMind\",\n  \"location\": \"Tallinn\",\n  \"remote\": \"on-site\",\n  \"salary\": \"\u20ac75,000\",\n  \"skills\": [\n    \"Git\",\n    \"Spark\",\n    \"Terraform\",\n    \"Redis\",\n  ]\n}",
+   "gold": {
+    "title": "AI Researcher",
+    "company": "ClearMind",
+    "location": "Tallinn",
+    "remote": "onsite",
+    "salary": "EUR 75k",
+    "skills": [
+     "Git",
+     "Spark",
+     "Terraform",
+     "Redis"
+    ]
+   }
+  },
+  {
+   "text": "Release Manager wanted at ClearLine. Work on-site in Hamburg. Must know Terraform, AWS, Go. Salary: EUR 67k per year.",
+   "output": "JSON object:\n\n```json\n{\n  \"title\": \"Release Manager\",\n  \"company\": \"ClearLine\",\n  \"location\": \"Hamburg\",\n  \"remote\": \"onsite\",\n  \"salary\": \"67,000 EUR\",\n  \"skills\": [\"web\", \"cloud\", \"cloud-native\", \"cloud-architecture\", \"cloud-computing\", \"cloud-services\", \"cloud-platforms\", \"cloud-architecture\", \"cloud-computing\", \"cloud-services\", \"cloud-platforms\", \"cloud-architecture\",",
+   "gold": {
+    "title": "Release Manager",
+    "company": "ClearLine",
+    "location": "Hamburg",
+    "remote": "onsite",
+    "salary": "EUR 67k",
+    "skills": [
+     "Terraform",
+     "AWS",
+     "Go"
+    ]
+   }
+  },
+  {
+   "text": "GoldenFlow is hiring a Cloud Architect in Oslo. This is a hybrid role in Oslo. You will use Git, AWS, GraphQL.",
+   "output": "Here is the JSON object with keys:\n\n```json\n{\n  \"title\": \"Cloud Architect\",\n  \"company\": \"GoldenFlow\",\n  \"location\": \"Oslo\",\n  \"remote\": \"onsite\",\n  \"salary\": \"$100,000\",\n  \"skills\": [\"graphql\", \"aws\", \"git\"],\n}\n```\n\nThis is the JSON object with keys:\n\n```json\n{\n  \"title\": \"Cloud Architect\",\n  \"company\": \"GoldenFlow\",\n  \"location\": \"Oslo\",\n ",
+   "gold": {
+    "title": "Cloud Architect",
+    "company": "GoldenFlow",
+    "location": "Oslo",
+    "remote": "hybrid",
+    "salary": null,
+    "skills": [
+     "Git",
+     "AWS",
+     "GraphQL"
+    ]
+   }
+  },
+  {
+   "text": "Solutions Engineer wanted at OpenLine. Work remote-first. Must know FastAPI, Kubernetes, Go. We offer EUR 73k annually.",
+   "output": "Here's a JSON object with the job posting:\n\n```json\n{\n  \"title\": \"Solutions Engineer\",\n  \"company\": \"OpenLine\",\n  \"location\": \"New York\",\n  \"remote\": \"onsite\",\n  \"salary\": \"$73,000\",\n  \"skills\": [\"Python\", \"JavaScript\", \"Node.js\", \"Go\", \"AWS\", \"AWS Lambda\", \"AWS Elasticsearch\", \"AWS Redshift\", \"AWS S3\", \"AWS Lambda\", \"AWS Elasticsearch\", \"AWS Redshift\",",
+   "gold": {
+    "title": "Solutions Engineer",
+    "company": "OpenLine",
+    "location": "Porto",
+    "remote": "remote",
+    "salary": "EUR 73k",
+    "skills": [
+     "FastAPI",
+     "Kubernetes",
+     "Go"
+    ]
+   }
+  },
+  {
+   "text": "OpenBase is hiring a Solutions Engineer in Lyon. This is 100% remote. You will use Go, Kubernetes, Kafka. We offer EUR 70k annually.",
+   "output": "Here is the JSON object with keys:\n\n```json\n{\n  \"title\": \"Solutions Engineer\",\n  \"company\": \"OpenBase\",\n  \"location\": \"Lyon\",\n  \"remote\": \"onsite\",\n  \"salary\": \"$70,000\",\n  \"skills\": [\"Kafka\", \"Go\", \"Kubernetes\"]\n}\n```\n\nThis JSON object is a valid JSON object in Go, Kubernetes, and Kafka.",
+   "gold": {
+    "title": "Solutions Engineer",
+    "company": "OpenBase",
+    "location": "Lyon",
+    "remote": "remote",
+    "salary": "EUR 70k",
+    "skills": [
+     "Go",
+     "Kubernetes",
+     "Kafka"
+    ]
+   }
+  },
+  {
+   "text": "Technical Writer wanted at NovaPoint. Work from our office in Oslo. Must know CI/CD, React, PostgreSQL.",
+   "output": "I'm thrilled to hear that you're looking to work at NovaPoint. As a technical writer, you'll have the opportunity to work on a wide range of projects, from front-end development to back-end server-side programming.\n\nTo get started, I recommend taking some time to familiarize yourself with the NovaPoint team and the technical aspects of the company. You can visit the NovaPoint website, LinkedIn, or contact the team directly to learn more about their projects, tools, and workflows.\n\nIn terms of specific skills, technical writers typically need to have a strong understanding of",
+   "gold": {
+    "title": "Technical Writer",
+    "company": "NovaPoint",
+    "location": "Oslo",
+    "remote": "onsite",
+    "salary": null,
+    "skills": [
+     "CI/CD",
+     "React",
+     "PostgreSQL"
+    ]
+   }
+  },
+  {
+   "text": "GreenPoint is hiring a Release Manager in Tallinn. This is a hybrid role in Tallinn. You will use FastAPI, Git, GraphQL, Redis. Compensation EUR 68k.",
+   "output": "{\n  \"title\": \"GreenPoint\",\n  \"company\": \"GreenPoint\",\n  \"location\": \"Tallinn\",\n  \"remote\": \"onsite\",\n  \"salary\": \"68k\",\n  \"skills\": [\"graphql\", \"git\", \"redis\"]\n}",
+   "gold": {
+    "title": "Release Manager",
+    "company": "GreenPoint",
+    "location": "Tallinn",
+    "remote": "hybrid",
+    "salary": "EUR 68k",
+    "skills": [
+     "FastAPI",
+     "Git",
+     "GraphQL",
+     "Redis"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: Release Manager, FreePoint, Hamburg. On site in hamburg. Skills needed: React, PostgreSQL, Redis. Compensation EUR 35k.",
+   "output": "{\n  \"title\": \"Hiring\",\n  \"company\": \"FreePoint\",\n  \"location\": \"Hamburg\",\n  \"remote\": true,\n  \"salary\": \"35,000 EUR\",\n  \"skills\": [\"React\", \"PostgreSQL\", \"Redis\"]\n}",
+   "gold": {
+    "title": "Release Manager",
+    "company": "FreePoint",
+    "location": "Hamburg",
+    "remote": "onsite",
+    "salary": "EUR 35k",
+    "skills": [
+     "React",
+     "PostgreSQL",
+     "Redis"
+    ]
+   }
+  },
+  {
+   "text": "AI Researcher wanted at SwiftStack. Work on-site in Brussels. Must know PyTorch, CI/CD.",
+   "output": "Here's a JSON object with the required information for the AI Researcher at SwiftStack in Brussels:\n\n```json\n{\n  \"title\": \"AI Researcher at SwiftStack in Brussels\",\n  \"company\": \"SwiftStack\",\n  \"location\": \"Brussels\",\n  \"remote\": \"onsite\",\n  \"salary\": \"$50000\",\n  \"skills\": [\"Python\", \"C++\", \"JavaScript\", \"SQL\", \"Machine Learning\", \"Data Science\", \"AI\"]\n}\n```\n\nThis JSON object includes the following keys:\n",
+   "gold": {
+    "title": "AI Researcher",
+    "company": "SwiftStack",
+    "location": "Brussels",
+    "remote": "onsite",
+    "salary": null,
+    "skills": [
+     "PyTorch",
+     "CI/CD"
+    ]
+   }
+  },
+  {
+   "text": "ClearPoint is hiring a Technical Writer in Oslo. This is 100% remote. You will use Redis, Spark, FastAPI. We offer EUR 73k annually.",
+   "output": "Here's the JSON object with keys:\n\n```json\n{\n  \"title\": \"Technical Writer\",\n  \"company\": \"ClearPoint\",\n  \"location\": \"Oslo\",\n  \"remote\": true,\n  \"salary\": \"\u20ac100000\",\n  \"skills\": [\"Python\", \"SQL\", \"R\", \"Python\", \"SQL\", \"R\", \"Python\", \"SQL\", \"R\", \"Python\", \"SQL\", \"R\", \"Python\", \"SQL\", \"R\", \"Python\", \"SQL\", \"R\", \"Python\", \"",
+   "gold": {
+    "title": "Technical Writer",
+    "company": "ClearPoint",
+    "location": "Oslo",
+    "remote": "remote",
+    "salary": "EUR 73k",
+    "skills": [
+     "Redis",
+     "Spark",
+     "FastAPI"
+    ]
+   }
+  },
+  {
+   "text": "Join RedFlow as a Platform Engineer (hybrid (office in Brussels)). Day to day: Rust, CI/CD, React. The team sits in Brussels.",
+   "output": "I'm a Platform Engineer in Brussels, working on a team of 10 engineers, including myself. We're a small team, but we're all passionate about building high-quality software solutions. Our team is based in Brussels, and we're a bit of a hub for innovation and collaboration.\n\nWe're a bit of a hybrid team, with a mix of experience in Rust and a bit of experience in React. We're a bit of a team player, and we like to work together to solve problems. We're a bit of a team player, too, and we like",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "RedFlow",
+    "location": "Brussels",
+    "remote": "hybrid",
+    "salary": null,
+    "skills": [
+     "Rust",
+     "CI/CD",
+     "React"
+    ]
+   }
+  },
+  {
+   "text": "We are FreePoint, looking for a Release Manager. The role is remote-first. Stack: Go, Docker, TypeScript, FastAPI. Location: Oslo.",
+   "output": "{\n  \"title\": \"Release Manager\",\n  \"company\": \"FreePoint\",\n  \"location\": \"Oslo\",\n  \"remote\": true,\n  \"salary\": \"$100000\",\n  \"skills\": [\"docker\", \"typeScript\", \"fastapi\"]\n}",
+   "gold": {
+    "title": "Release Manager",
+    "company": "FreePoint",
+    "location": "Oslo",
+    "remote": "remote",
+    "salary": null,
+    "skills": [
+     "Go",
+     "Docker",
+     "TypeScript",
+     "FastAPI"
+    ]
+   }
+  },
+  {
+   "text": "We are GreenMind, looking for a Solutions Engineer. The role is remote-first. Stack: TypeScript, Go, Git, CI/CD. Location: Hamburg. We offer EUR 87k annually.",
+   "output": "{\n  \"title\": \"Solutions Engineer\",\n  \"company\": \"GreenMind\",\n  \"location\": \"Hamburg\",\n  \"remote\": true,\n  \"salary\": \"$87,000\",\n  \"skills\": [\"web development\", \"cloud computing\", \"cloud migration\", \"cloud infrastructure\", \"cloud management\", \"cloud computing\", \"cloud computing services\", \"cloud computing solutions\", \"cloud computing platforms\", \"cloud computing platforms\", \"cloud computing platforms\", \"cloud computing platforms\", \"cloud computing platforms\", \"cloud computing platforms\", \"cloud computing platforms\", \"",
+   "gold": {
+    "title": "Solutions Engineer",
+    "company": "GreenMind",
+    "location": "Hamburg",
+    "remote": "remote",
+    "salary": "EUR 87k",
+    "skills": [
+     "TypeScript",
+     "Go",
+     "Git",
+     "CI/CD"
+    ]
+   }
+  },
+  {
+   "text": "Join BlueHub as a Cloud Architect (100% remote). Day to day: SQL, PostgreSQL, Python, Rust. The team sits in Oslo. Compensation EUR 74k.",
+   "output": "{\n  \"title\": \"Cloud Architect\",\n  \"company\": \"BlueHub\",\n  \"location\": \"Oslo\",\n  \"remote\": \"onsite\",\n  \"salary\": \"74,000 EUR\",\n  \"skills\": [\"SQL\", \"Python\", \"R\"],\n  \"description\": \"Started as a Cloud Architect at BlueHub in 2018. Since then, I've worked on a wide range of projects, including building a custom cloud infrastructure for a small startup. I've also worked on a few projects for a large corporation, including a",
+   "gold": {
+    "title": "Cloud Architect",
+    "company": "BlueHub",
+    "location": "Oslo",
+    "remote": "remote",
+    "salary": "EUR 74k",
+    "skills": [
+     "SQL",
+     "PostgreSQL",
+     "Python",
+     "Rust"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: Solutions Engineer, GreenCorp, Porto. On-site in porto. Skills needed: Rust, CI/CD, PyTorch.",
+   "output": "{\n  \"title\": \"Solutions Engineer\",\n  \"company\": \"GreenCorp\",\n  \"location\": \"Porto\",\n  \"remote\": true,\n  \"salary\": \"$50,000\",\n  \"skills\": [\"Rust\", \"CI/CD\", \"PyTorch\"],\n}",
+   "gold": {
+    "title": "Solutions Engineer",
+    "company": "GreenCorp",
+    "location": "Porto",
+    "remote": "onsite",
+    "salary": null,
+    "skills": [
+     "Rust",
+     "CI/CD",
+     "PyTorch"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: Release Manager, SilverFlow, Oslo. On-site in oslo. Skills needed: Go, GraphQL. Pay range EUR 36k-43k.",
+   "output": "{\n  \"title\": \"On-site in Oslo\",\n  \"company\": \"Oslo\",\n  \"location\": \"Oslo\",\n  \"remote\": \"on-site\",\n  \"salary\": \"\u20ac36,000\",\n  \"skills\": [\"Go\", \"GraphQL\"],\n  \"pay\": \"\u20ac43,000\"\n}",
+   "gold": {
+    "title": "Release Manager",
+    "company": "SilverFlow",
+    "location": "Oslo",
+    "remote": "onsite",
+    "salary": "EUR 36k-43k",
+    "skills": [
+     "Go",
+     "GraphQL"
+    ]
+   }
+  },
+  {
+   "text": "We are FreeLine, looking for a Technical Writer. The role is on site in Brussels. Stack: CI/CD, Linux. Location: Brussels. Compensation EUR 45k.",
+   "output": "JSON Object:\n\n```json\n{\n  \"title\": \"Technical Writer\",\n  \"company\": \"FreeLine\",\n  \"location\": \"Brussels\",\n  \"salary\": \"\u20ac45,000\",\n  \"skills\": [\"Linux\", \"C++\", \"Python\", \"JavaScript\", \"HTML\", \"CSS\", \"SQL\", \"Python\", \"Java\", \"C++\", \"JavaScript\", \"HTML\", \"CSS\", \"SQL\", \"Python\", \"Java\", \"C++\", \"JavaScript\", \"HTML\", \"CSS\", \"SQL\",",
+   "gold": {
+    "title": "Technical Writer",
+    "company": "FreeLine",
+    "location": "Brussels",
+    "remote": "onsite",
+    "salary": "EUR 45k",
+    "skills": [
+     "CI/CD",
+     "Linux"
+    ]
+   }
+  },
+  {
+   "text": "BlueMind is hiring a Solutions Engineer in Porto. This is fully remote. You will use AWS, Spark, Redis.",
+   "output": "Here's the JSON object with keys:\n\n```json\n{\n  \"title\": \"Solutions Engineer\",\n  \"company\": \"BlueMind\",\n  \"location\": \"Porto\",\n  \"remote\": true,\n  \"salary\": \"$100,000\",\n  \"skills\": [\"Python\", \"SQL\", \"Spark\", \"Redis\"],\n}\n```\n\nI've used the AWS, Spark, and Redis libraries to create the JSON object. The AWS keys are `AWS_ACCESS_KEY_ID` and `AWS_",
+   "gold": {
+    "title": "Solutions Engineer",
+    "company": "BlueMind",
+    "location": "Porto",
+    "remote": "remote",
+    "salary": null,
+    "skills": [
+     "AWS",
+     "Spark",
+     "Redis"
+    ]
+   }
+  },
+  {
+   "text": "Technical Writer wanted at NextCorp. Work on-site in Lyon. Must know TypeScript, CI/CD.",
+   "output": "I'm an AI assistant specialized in technical writing and content creation. I can help with various tasks, including:\n\n1. Technical writing: Writing about technical topics, such as software development, programming languages, and coding languages.\n2. Content creation: Writing articles, blog posts, and other content related to technical topics.\n3. Technical writing: Writing about technical topics, such as software development, programming languages, and coding languages.\n4. Technical writing: Writing about technical topics, such as software development, programming languages, and coding languages.\n5. Content creation: Writing articles,",
+   "gold": {
+    "title": "Technical Writer",
+    "company": "NextCorp",
+    "location": "Lyon",
+    "remote": "onsite",
+    "salary": null,
+    "skills": [
+     "TypeScript",
+     "CI/CD"
+    ]
+   }
+  },
+  {
+   "text": "Cloud Architect wanted at NovaLine. Work remote-first. Must know Docker, Terraform, Redis. We offer EUR 67k annually.",
+   "output": "Here's a JSON object with the job posting:\n\n```json\n{\n  \"title\": \"Cloud Architect\",\n  \"company\": \"NovaLine\",\n  \"location\": \"London\",\n  \"remote\": true,\n  \"salary\": \"\u00a3100,000\",\n  \"skills\": [\"Docker\", \"Redis\"],\n  \"description\": \"A role in cloud architecture, focusing on managing and optimizing cloud infrastructure for businesses\",\n  \"start_date\": \"2023-01-01\",\n  \"end_date\": \"2",
+   "gold": {
+    "title": "Cloud Architect",
+    "company": "NovaLine",
+    "location": "Brussels",
+    "remote": "remote",
+    "salary": "EUR 67k",
+    "skills": [
+     "Docker",
+     "Terraform",
+     "Redis"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: Platform Engineer, PeakLine, Lyon. On-site in lyon. Skills needed: FastAPI, Redis. We offer EUR 86k annually.",
+   "output": "{\n  \"title\": \"Platform Engineer, PeakLine, Lyon\",\n  \"company\": \"PeakLine\",\n  \"location\": \"Lyon\",\n  \"remote\": \"on-site\",\n  \"salary\": \"86k\",\n  \"skills\": [\n    \"FastAPI\",\n    \"Redis\",\n  ]\n}",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "PeakLine",
+    "location": "Lyon",
+    "remote": "onsite",
+    "salary": "EUR 86k",
+    "skills": [
+     "FastAPI",
+     "Redis"
+    ]
+   }
+  },
+  {
+   "text": "Cloud Architect wanted at OpenHub. Work a hybrid role in Oslo. Must know Docker, Kubernetes, PostgreSQL.",
+   "output": "I'm an open-source cloud architect, so I have a strong background in Docker, Kubernetes, and PostgreSQL. I'm currently working as a hybrid role in Oslo, Norway, where I work on a team of 10-15 people.\n\nHere's a sample JSON object that describes my role:\n\n```json\n{\n  \"title\": \"Cloud Architect\",\n  \"company\": \"Cloud Architect\",\n  \"location\": \"Oslo\",\n  \"remote\": true,\n  \"salary\": \"$100,000\",\n ",
+   "gold": {
+    "title": "Cloud Architect",
+    "company": "OpenHub",
+    "location": "Oslo",
+    "remote": "hybrid",
+    "salary": null,
+    "skills": [
+     "Docker",
+     "Kubernetes",
+     "PostgreSQL"
+    ]
+   }
+  },
+  {
+   "text": "We are SwiftPoint, looking for a AI Researcher. The role is a hybrid role in Brussels. Stack: PostgreSQL, SQL. Location: Brussels. Pay range EUR 31k-46k.",
+   "output": "Here is the JSON object with the job posting:\n\n```json\n{\n  \"title\": \"Hybrid Role in Brussels\",\n  \"company\": \"Stack\",\n  \"location\": \"Bruges\",\n  \"remote\": \"onsite\",\n  \"salary\": \"\u20ac31,000\",\n  \"skills\": [\"SQL\", \"Python\", \"C++\", \"JavaScript\", \"HTML\", \"CSS\", \"SQL Server\", \"SQL Server Management Studio\", \"SQL Server\", \"SQL Server Management Studio\", \"SQL Server\", \"SQL Server Management Studio\", \"",
+   "gold": {
+    "title": "AI Researcher",
+    "company": "SwiftPoint",
+    "location": "Brussels",
+    "remote": "hybrid",
+    "salary": "EUR 31k-46k",
+    "skills": [
+     "PostgreSQL",
+     "SQL"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: AI Researcher, SilverHub, Hamburg. Fully remote. Skills needed: Spark, GraphQL, Terraform, TypeScript. We offer EUR 43k annually.",
+   "output": "{\n  \"title\": \"AI Researcher, SilverHub, Hamburg\",\n  \"company\": \"AI Researcher, SilverHub, Hamburg\",\n  \"location\": \"Hamburg\",\n  \"remote\": \"onsite\",\n  \"salary\": \"\u20ac43,000\",\n  \"skills\": [\n    \"Spark, GraphQL, Terraform, TypeScript\",\n    \"EUR 43,000\",\n  ]\n}",
+   "gold": {
+    "title": "AI Researcher",
+    "company": "SilverHub",
+    "location": "Hamburg",
+    "remote": "remote",
+    "salary": "EUR 43k",
+    "skills": [
+     "Spark",
+     "GraphQL",
+     "Terraform",
+     "TypeScript"
+    ]
+   }
+  },
+  {
+   "text": "Hiring: Release Manager, PrimeMind, Oslo. On-site in oslo. Skills needed: React, PyTorch, Spark. We offer EUR 53k annually.",
+   "output": "{\n  \"title\": \"On-site in Oslo\",\n  \"company\": \"PrimeMind\",\n  \"location\": \"Oslo\",\n  \"remote\": \"on-site\",\n  \"salary\": \"53k\",\n  \"skills\": [\"react\", \"pytorch\", \"spark\"],\n  \"on-site\": \"oslo\",\n  \"salary\": \"53k\",\n  \"skills\": [\"react\", \"pytorch\", \"spark\"],\n}",
+   "gold": {
+    "title": "Release Manager",
+    "company": "PrimeMind",
+    "location": "Oslo",
+    "remote": "onsite",
+    "salary": "EUR 53k",
+    "skills": [
+     "React",
+     "PyTorch",
+     "Spark"
+    ]
+   }
+  },
+  {
+   "text": "We are PrimeBase, looking for a Platform Engineer. The role is fully remote. Stack: PyTorch, Redis, Python, React. Location: Tallinn. Pay range EUR 54k-61k.",
+   "output": "{\n  \"title\": \"Platform Engineer\",\n  \"company\": \"PrimeBase\",\n  \"location\": \"Tallinn\",\n  \"remote\": \"onsite\",\n  \"salary\": \"54k\",\n  \"skills\": [\"Python\", \"Redis\", \"Python\", \"React\"]\n}",
+   "gold": {
+    "title": "Platform Engineer",
+    "company": "PrimeBase",
+    "location": "Tallinn",
+    "remote": "remote",
+    "salary": "EUR 54k-61k",
+    "skills": [
+     "PyTorch",
+     "Redis",
+     "Python",
+     "React"
+    ]
+   }
+  },
+  {
+   "text": "Solutions Engineer wanted at TrueFlow. Work on site in Porto. Must know Go, Git, AWS. Pay range EUR 49k-56k.",
+   "output": "I'm sorry for the misunderstanding, but as a job posting, I don't have the ability to access the specific job posting. However, I can provide you with a JSON object that contains the job posting information.\n\nHere's a sample JSON object:\n\n```json\n{\n  \"title\": \"Solutions Engineer\",\n  \"company\": \"TrueFlow\",\n  \"location\": \"Porto\",\n  \"remote\": \"onsite\",\n  \"salary\": \"56,000\",\n  \"skills\": [\"Python\", \"JavaScript\", \"SQL\", \"AWS",
+   "gold": {
+    "title": "Solutions Engineer",
+    "company": "TrueFlow",
+    "location": "Porto",
+    "remote": "onsite",
+    "salary": "EUR 49k-56k",
+    "skills": [
+     "Go",
+     "Git",
+     "AWS"
+    ]
+   }
+  },
+  {
+   "text": "SilverPoint is hiring a Cloud Architect in Hamburg. This is a hybrid role in Hamburg. You will use React, PyTorch, TypeScript, Python. We offer EUR 81k annually.",
+   "output": "JSON object:\n\n```json\n{\n  \"title\": \"Cloud Architect in Hamburg\",\n  \"company\": \"SilverPoint\",\n  \"location\": \"Hamburg\",\n  \"remote\": \"onsite\",\n  \"salary\": \"\u20ac81,000\",\n  \"skills\": [\"Python\", \"R\", \"SQL\"],\n  \"react\": \"1.0.0\",\n  \"pytorch\": \"1.1.0\",\n  \"typeScript\": \"1.0.0\",\n  \"python\": \"1.2.0\"\n}\n",
+   "gold": {
+    "title": "Cloud Architect",
+    "company": "SilverPoint",
+    "location": "Hamburg",
+    "remote": "hybrid",
+    "salary": "EUR 81k",
+    "skills": [
+     "React",
+     "PyTorch",
+     "TypeScript",
+     "Python"
+    ]
+   }
+  }
+ ]
+}

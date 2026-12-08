@@ -1,0 +1,2254 @@
+[
+ {
+  "text": "TrueWorks is hiring a Product Manager in Dublin. This is on-site in Dublin. You will use Kubernetes, FastAPI, SQL, Go. We offer EUR 35k annually.",
+  "gold": {
+   "title": "Product Manager",
+   "company": "TrueWorks",
+   "location": "Dublin",
+   "remote": "onsite",
+   "salary": "EUR 35k",
+   "skills": [
+    "Kubernetes",
+    "FastAPI",
+    "SQL",
+    "Go"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Data Engineer, SwiftSystems, Paris. On site in paris. Skills needed: Terraform, CI/CD.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "SwiftSystems",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Terraform",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: DevOps Engineer, PeakLabs, Milan. Fully remote. Skills needed: PostgreSQL, React, Rust. Salary: EUR 49k per year.",
+  "gold": {
+   "title": "DevOps Engineer",
+   "company": "PeakLabs",
+   "location": "Milan",
+   "remote": "remote",
+   "salary": "EUR 49k",
+   "skills": [
+    "PostgreSQL",
+    "React",
+    "Rust"
+   ]
+  }
+ },
+ {
+  "text": "Join PrimeCloud as a Data Analyst (fully remote). Day to day: SQL, AWS, Kafka, PostgreSQL. The team sits in Vienna.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "PrimeCloud",
+   "location": "Vienna",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "SQL",
+    "AWS",
+    "Kafka",
+    "PostgreSQL"
+   ]
+  }
+ },
+ {
+  "text": "Frontend Developer wanted at NextCloud. Work on site in Berlin. Must know Docker, CI/CD. We offer EUR 61k annually.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "NextCloud",
+   "location": "Berlin",
+   "remote": "onsite",
+   "salary": "EUR 61k",
+   "skills": [
+    "Docker",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Data Engineer, RedSystems, Paris. From our office in paris. Skills needed: Kafka, PostgreSQL.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "RedSystems",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Kafka",
+    "PostgreSQL"
+   ]
+  }
+ },
+ {
+  "text": "Site Reliability Engineer wanted at TrueCloud. Work remote-first. Must know Spark, Docker, CI/CD, PyTorch. Salary: EUR 72k per year.",
+  "gold": {
+   "title": "Site Reliability Engineer",
+   "company": "TrueCloud",
+   "location": "Lisbon",
+   "remote": "remote",
+   "salary": "EUR 72k",
+   "skills": [
+    "Spark",
+    "Docker",
+    "CI/CD",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "We are NextData, looking for a Site Reliability Engineer. The role is remote-first. Stack: Spark, FastAPI. Location: Paris. Salary: EUR 37k per year.",
+  "gold": {
+   "title": "Site Reliability Engineer",
+   "company": "NextData",
+   "location": "Paris",
+   "remote": "remote",
+   "salary": "EUR 37k",
+   "skills": [
+    "Spark",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Site Reliability Engineer, ClearWorks, Berlin. A hybrid role in berlin. Skills needed: Docker, TypeScript, Spark. We offer EUR 47k annually.",
+  "gold": {
+   "title": "Site Reliability Engineer",
+   "company": "ClearWorks",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "salary": "EUR 47k",
+   "skills": [
+    "Docker",
+    "TypeScript",
+    "Spark"
+   ]
+  }
+ },
+ {
+  "text": "Join BrightLogic as a QA Engineer (hybrid, based in Dublin). Day to day: Docker, TypeScript. The team sits in Dublin. Salary: EUR 72k per year.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "BrightLogic",
+   "location": "Dublin",
+   "remote": "hybrid",
+   "salary": "EUR 72k",
+   "skills": [
+    "Docker",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Frontend Developer, GoldenData, Milan. From our office in milan. Skills needed: FastAPI, CI/CD, Linux, React. We offer EUR 62k annually.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "GoldenData",
+   "location": "Milan",
+   "remote": "onsite",
+   "salary": "EUR 62k",
+   "skills": [
+    "FastAPI",
+    "CI/CD",
+    "Linux",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "Join PeakLogic as a Product Manager (from our office in Paris). Day to day: Redis, SQL, AWS, Docker. The team sits in Paris.",
+  "gold": {
+   "title": "Product Manager",
+   "company": "PeakLogic",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Redis",
+    "SQL",
+    "AWS",
+    "Docker"
+   ]
+  }
+ },
+ {
+  "text": "GoldenSystems is hiring a QA Engineer in Prague. This is on-site in Prague. You will use CI/CD, React.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "GoldenSystems",
+   "location": "Prague",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "CI/CD",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "Join RedSoft as a Security Analyst (on site in Paris). Day to day: FastAPI, GraphQL, Kafka. The team sits in Paris. We offer EUR 84k annually.",
+  "gold": {
+   "title": "Security Analyst",
+   "company": "RedSoft",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": "EUR 84k",
+   "skills": [
+    "FastAPI",
+    "GraphQL",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Data Analyst, FreeData, Turin. On site in turin. Skills needed: PyTorch, Kafka, TypeScript. Pay range EUR 43k-59k.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "FreeData",
+   "location": "Turin",
+   "remote": "onsite",
+   "salary": "EUR 43k-59k",
+   "skills": [
+    "PyTorch",
+    "Kafka",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Frontend Developer, NovaTech, Dublin. On site in dublin. Skills needed: Go, FastAPI, TypeScript. Pay range EUR 44k-59k.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "NovaTech",
+   "location": "Dublin",
+   "remote": "onsite",
+   "salary": "EUR 44k-59k",
+   "skills": [
+    "Go",
+    "FastAPI",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "Join PrimeSoft as a Product Manager (on-site in Warsaw). Day to day: Kafka, FastAPI, Python, Rust. The team sits in Warsaw.",
+  "gold": {
+   "title": "Product Manager",
+   "company": "PrimeSoft",
+   "location": "Warsaw",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Kafka",
+    "FastAPI",
+    "Python",
+    "Rust"
+   ]
+  }
+ },
+ {
+  "text": "We are BrightSoft, looking for a Site Reliability Engineer. The role is a hybrid role in Prague. Stack: FastAPI, GraphQL, Docker, Terraform. Location: Prague. Compensation EUR 60k.",
+  "gold": {
+   "title": "Site Reliability Engineer",
+   "company": "BrightSoft",
+   "location": "Prague",
+   "remote": "hybrid",
+   "salary": "EUR 60k",
+   "skills": [
+    "FastAPI",
+    "GraphQL",
+    "Docker",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "We are FreeApps, looking for a Security Analyst. The role is hybrid (office in Milan). Stack: Docker, Kubernetes, Redis. Location: Milan.",
+  "gold": {
+   "title": "Security Analyst",
+   "company": "FreeApps",
+   "location": "Milan",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Docker",
+    "Kubernetes",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "We are FreeWorks, looking for a Product Manager. The role is hybrid, based in Dublin. Stack: Redis, Spark, GraphQL, Docker. Location: Dublin.",
+  "gold": {
+   "title": "Product Manager",
+   "company": "FreeWorks",
+   "location": "Dublin",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Redis",
+    "Spark",
+    "GraphQL",
+    "Docker"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: ML Engineer, SilverLabs, Prague. Hybrid (office in prague). Skills needed: GraphQL, Kafka.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "SilverLabs",
+   "location": "Prague",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "GraphQL",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "We are SilverLabs, looking for a Backend Developer. The role is fully remote. Stack: React, PostgreSQL, AWS, Rust. Location: Warsaw.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "SilverLabs",
+   "location": "Warsaw",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "React",
+    "PostgreSQL",
+    "AWS",
+    "Rust"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Data Engineer, TrueData, Paris. On-site in paris. Skills needed: FastAPI, Spark, Go, PostgreSQL.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "TrueData",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "FastAPI",
+    "Spark",
+    "Go",
+    "PostgreSQL"
+   ]
+  }
+ },
+ {
+  "text": "SilverTech is hiring a ML Engineer in Vienna. This is fully remote. You will use TypeScript, Python, React.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "SilverTech",
+   "location": "Vienna",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "TypeScript",
+    "Python",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "TrueTech is hiring a Data Engineer in Vienna. This is hybrid, based in Vienna. You will use SQL, Terraform, AWS, PyTorch.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "TrueTech",
+   "location": "Vienna",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "SQL",
+    "Terraform",
+    "AWS",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "QA Engineer wanted at RedWare. Work 100% remote. Must know AWS, PyTorch, Spark, Go.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "RedWare",
+   "location": "Prague",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "AWS",
+    "PyTorch",
+    "Spark",
+    "Go"
+   ]
+  }
+ },
+ {
+  "text": "We are PrimeWare, looking for a ML Engineer. The role is from our office in Paris. Stack: Linux, Docker, Terraform. Location: Paris. Salary: EUR 43k per year.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "PrimeWare",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": "EUR 43k",
+   "skills": [
+    "Linux",
+    "Docker",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "We are OpenWorks, looking for a Frontend Developer. The role is hybrid, based in Turin. Stack: Kubernetes, Redis, Kafka, TypeScript. Location: Turin.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "OpenWorks",
+   "location": "Turin",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Kubernetes",
+    "Redis",
+    "Kafka",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Data Engineer, GoldenLogic, Paris. A hybrid role in paris. Skills needed: FastAPI, Linux. Compensation EUR 53k.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "GoldenLogic",
+   "location": "Paris",
+   "remote": "hybrid",
+   "salary": "EUR 53k",
+   "skills": [
+    "FastAPI",
+    "Linux"
+   ]
+  }
+ },
+ {
+  "text": "NextWare is hiring a Site Reliability Engineer in Milan. This is a hybrid role in Milan. You will use GraphQL, Git, Go, Docker. Salary: EUR 88k per year.",
+  "gold": {
+   "title": "Site Reliability Engineer",
+   "company": "NextWare",
+   "location": "Milan",
+   "remote": "hybrid",
+   "salary": "EUR 88k",
+   "skills": [
+    "GraphQL",
+    "Git",
+    "Go",
+    "Docker"
+   ]
+  }
+ },
+ {
+  "text": "BrightData is hiring a Backend Developer in Turin. This is hybrid, based in Turin. You will use PyTorch, Redis, React. Compensation EUR 62k.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "BrightData",
+   "location": "Turin",
+   "remote": "hybrid",
+   "salary": "EUR 62k",
+   "skills": [
+    "PyTorch",
+    "Redis",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "Site Reliability Engineer wanted at BrightLabs. Work hybrid, based in Turin. Must know Python, Docker, PyTorch. Salary: EUR 84k per year.",
+  "gold": {
+   "title": "Site Reliability Engineer",
+   "company": "BrightLabs",
+   "location": "Turin",
+   "remote": "hybrid",
+   "salary": "EUR 84k",
+   "skills": [
+    "Python",
+    "Docker",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "Backend Developer wanted at GreenWare. Work remote-first. Must know GraphQL, React, SQL. Pay range EUR 45k-53k.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "GreenWare",
+   "location": "Lisbon",
+   "remote": "remote",
+   "salary": "EUR 45k-53k",
+   "skills": [
+    "GraphQL",
+    "React",
+    "SQL"
+   ]
+  }
+ },
+ {
+  "text": "DevOps Engineer wanted at BlueWorks. Work remote-first. Must know AWS, Git, Spark, Go. Salary: EUR 47k per year.",
+  "gold": {
+   "title": "DevOps Engineer",
+   "company": "BlueWorks",
+   "location": "Madrid",
+   "remote": "remote",
+   "salary": "EUR 47k",
+   "skills": [
+    "AWS",
+    "Git",
+    "Spark",
+    "Go"
+   ]
+  }
+ },
+ {
+  "text": "Join BlueLabs as a Backend Developer (100% remote). Day to day: Go, Kafka. The team sits in Warsaw. We offer EUR 58k annually.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "BlueLabs",
+   "location": "Warsaw",
+   "remote": "remote",
+   "salary": "EUR 58k",
+   "skills": [
+    "Go",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "PeakTech is hiring a Frontend Developer in Warsaw. This is on-site in Warsaw. You will use AWS, React, Redis.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "PeakTech",
+   "location": "Warsaw",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "AWS",
+    "React",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "We are SilverLabs, looking for a Data Analyst. The role is remote-first. Stack: TypeScript, SQL, Docker. Location: Dublin.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "SilverLabs",
+   "location": "Dublin",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "TypeScript",
+    "SQL",
+    "Docker"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Support Engineer, ClearLabs, Turin. From our office in turin. Skills needed: Python, PyTorch, FastAPI.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "ClearLabs",
+   "location": "Turin",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Python",
+    "PyTorch",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "We are TrueSoft, looking for a Backend Developer. The role is from our office in Madrid. Stack: Python, Linux. Location: Madrid.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "TrueSoft",
+   "location": "Madrid",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Python",
+    "Linux"
+   ]
+  }
+ },
+ {
+  "text": "We are SwiftTech, looking for a Backend Developer. The role is hybrid, based in Rome. Stack: Redis, CI/CD. Location: Rome. Compensation EUR 31k.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "SwiftTech",
+   "location": "Rome",
+   "remote": "hybrid",
+   "salary": "EUR 31k",
+   "skills": [
+    "Redis",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Data Engineer, RedApps, Turin. 100% remote. Skills needed: Redis, Linux, Kafka, React. Salary: EUR 69k per year.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "RedApps",
+   "location": "Turin",
+   "remote": "remote",
+   "salary": "EUR 69k",
+   "skills": [
+    "Redis",
+    "Linux",
+    "Kafka",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "BoldTech is hiring a ML Engineer in Vienna. This is 100% remote. You will use CI/CD, Terraform. Compensation EUR 32k.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "BoldTech",
+   "location": "Vienna",
+   "remote": "remote",
+   "salary": "EUR 32k",
+   "skills": [
+    "CI/CD",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Data Engineer, PeakWare, Milan. Fully remote. Skills needed: Rust, Terraform, Kafka, PyTorch.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "PeakWare",
+   "location": "Milan",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Rust",
+    "Terraform",
+    "Kafka",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "We are RedTech, looking for a Data Analyst. The role is remote-first. Stack: Docker, PyTorch, Terraform. Location: Warsaw.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "RedTech",
+   "location": "Warsaw",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Docker",
+    "PyTorch",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Support Engineer, SwiftWare, Paris. From our office in paris. Skills needed: Git, SQL, AWS, Docker. Compensation EUR 51k.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "SwiftWare",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": "EUR 51k",
+   "skills": [
+    "Git",
+    "SQL",
+    "AWS",
+    "Docker"
+   ]
+  }
+ },
+ {
+  "text": "Support Engineer wanted at SilverLabs. Work a hybrid role in Milan. Must know Kubernetes, AWS, Kafka, Git.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "SilverLabs",
+   "location": "Milan",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Kubernetes",
+    "AWS",
+    "Kafka",
+    "Git"
+   ]
+  }
+ },
+ {
+  "text": "Join NextWare as a Support Engineer (fully remote). Day to day: Docker, Kafka, Python. The team sits in Rome. Compensation EUR 34k.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "NextWare",
+   "location": "Rome",
+   "remote": "remote",
+   "salary": "EUR 34k",
+   "skills": [
+    "Docker",
+    "Kafka",
+    "Python"
+   ]
+  }
+ },
+ {
+  "text": "Data Analyst wanted at PrimeSoft. Work on-site in Prague. Must know Go, PyTorch, FastAPI, React. Salary: EUR 70k per year.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "PrimeSoft",
+   "location": "Prague",
+   "remote": "onsite",
+   "salary": "EUR 70k",
+   "skills": [
+    "Go",
+    "PyTorch",
+    "FastAPI",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "Support Engineer wanted at SwiftWare. Work on-site in Paris. Must know Kafka, Spark. We offer EUR 76k annually.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "SwiftWare",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": "EUR 76k",
+   "skills": [
+    "Kafka",
+    "Spark"
+   ]
+  }
+ },
+ {
+  "text": "Data Analyst wanted at PeakCloud. Work from our office in Lisbon. Must know Redis, Kubernetes, AWS.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "PeakCloud",
+   "location": "Lisbon",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Redis",
+    "Kubernetes",
+    "AWS"
+   ]
+  }
+ },
+ {
+  "text": "BrightCloud is hiring a Data Analyst in Paris. This is hybrid (office in Paris). You will use FastAPI, PostgreSQL.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "BrightCloud",
+   "location": "Paris",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "FastAPI",
+    "PostgreSQL"
+   ]
+  }
+ },
+ {
+  "text": "Join BrightSystems as a Backend Developer (hybrid (office in Dublin)). Day to day: Terraform, PyTorch. The team sits in Dublin. Compensation EUR 50k.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "BrightSystems",
+   "location": "Dublin",
+   "remote": "hybrid",
+   "salary": "EUR 50k",
+   "skills": [
+    "Terraform",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "Join NovaLogic as a Data Engineer (on site in Vienna). Day to day: SQL, PostgreSQL. The team sits in Vienna. Compensation EUR 78k.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "NovaLogic",
+   "location": "Vienna",
+   "remote": "onsite",
+   "salary": "EUR 78k",
+   "skills": [
+    "SQL",
+    "PostgreSQL"
+   ]
+  }
+ },
+ {
+  "text": "ML Engineer wanted at BlueTech. Work a hybrid role in Turin. Must know Git, GraphQL, PyTorch.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "BlueTech",
+   "location": "Turin",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Git",
+    "GraphQL",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "We are PeakSoft, looking for a Frontend Developer. The role is 100% remote. Stack: Kubernetes, TypeScript, CI/CD. Location: Amsterdam.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "PeakSoft",
+   "location": "Amsterdam",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Kubernetes",
+    "TypeScript",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "We are NextCloud, looking for a Support Engineer. The role is on site in Paris. Stack: Terraform, Docker. Location: Paris. Compensation EUR 65k.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "NextCloud",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": "EUR 65k",
+   "skills": [
+    "Terraform",
+    "Docker"
+   ]
+  }
+ },
+ {
+  "text": "Join OpenData as a Security Analyst (on site in Berlin). Day to day: Redis, PostgreSQL, Go. The team sits in Berlin. Salary: EUR 47k per year.",
+  "gold": {
+   "title": "Security Analyst",
+   "company": "OpenData",
+   "location": "Berlin",
+   "remote": "onsite",
+   "salary": "EUR 47k",
+   "skills": [
+    "Redis",
+    "PostgreSQL",
+    "Go"
+   ]
+  }
+ },
+ {
+  "text": "QA Engineer wanted at BrightApps. Work 100% remote. Must know AWS, Docker, PyTorch, Terraform. We offer EUR 71k annually.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "BrightApps",
+   "location": "Turin",
+   "remote": "remote",
+   "salary": "EUR 71k",
+   "skills": [
+    "AWS",
+    "Docker",
+    "PyTorch",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Backend Developer, NovaWorks, Paris. Remote-first. Skills needed: Kafka, Python, Docker, Redis.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "NovaWorks",
+   "location": "Paris",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Kafka",
+    "Python",
+    "Docker",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "Join NextWare as a DevOps Engineer (on-site in Rome). Day to day: Go, Kubernetes. The team sits in Rome.",
+  "gold": {
+   "title": "DevOps Engineer",
+   "company": "NextWare",
+   "location": "Rome",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Go",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "RedTech is hiring a Backend Developer in Milan. This is on-site in Milan. You will use SQL, Git, React, PyTorch. Salary: EUR 57k per year.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "RedTech",
+   "location": "Milan",
+   "remote": "onsite",
+   "salary": "EUR 57k",
+   "skills": [
+    "SQL",
+    "Git",
+    "React",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "Security Analyst wanted at ClearTech. Work a hybrid role in Berlin. Must know GraphQL, Python. Compensation EUR 49k.",
+  "gold": {
+   "title": "Security Analyst",
+   "company": "ClearTech",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "salary": "EUR 49k",
+   "skills": [
+    "GraphQL",
+    "Python"
+   ]
+  }
+ },
+ {
+  "text": "SwiftWare is hiring a Data Engineer in Berlin. This is fully remote. You will use PostgreSQL, Git. We offer EUR 42k annually.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "SwiftWare",
+   "location": "Berlin",
+   "remote": "remote",
+   "salary": "EUR 42k",
+   "skills": [
+    "PostgreSQL",
+    "Git"
+   ]
+  }
+ },
+ {
+  "text": "Mobile Developer wanted at BrightSoft. Work hybrid, based in Paris. Must know SQL, Linux, PostgreSQL. Salary: EUR 55k per year.",
+  "gold": {
+   "title": "Mobile Developer",
+   "company": "BrightSoft",
+   "location": "Paris",
+   "remote": "hybrid",
+   "salary": "EUR 55k",
+   "skills": [
+    "SQL",
+    "Linux",
+    "PostgreSQL"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Support Engineer, RedSoft, Berlin. Hybrid, based in berlin. Skills needed: Spark, Terraform. Salary: EUR 86k per year.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "RedSoft",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "salary": "EUR 86k",
+   "skills": [
+    "Spark",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "FreeApps is hiring a ML Engineer in Berlin. This is a hybrid role in Berlin. You will use SQL, React, Redis, GraphQL. We offer EUR 68k annually.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "FreeApps",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "salary": "EUR 68k",
+   "skills": [
+    "SQL",
+    "React",
+    "Redis",
+    "GraphQL"
+   ]
+  }
+ },
+ {
+  "text": "Product Manager wanted at BlueWorks. Work remote-first. Must know Kubernetes, Docker, TypeScript, Linux. Salary: EUR 71k per year.",
+  "gold": {
+   "title": "Product Manager",
+   "company": "BlueWorks",
+   "location": "Amsterdam",
+   "remote": "remote",
+   "salary": "EUR 71k",
+   "skills": [
+    "Kubernetes",
+    "Docker",
+    "TypeScript",
+    "Linux"
+   ]
+  }
+ },
+ {
+  "text": "We are PeakCloud, looking for a QA Engineer. The role is on-site in Amsterdam. Stack: Docker, PyTorch. Location: Amsterdam.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "PeakCloud",
+   "location": "Amsterdam",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Docker",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "Join PeakCloud as a Frontend Developer (on-site in Paris). Day to day: Kafka, AWS, FastAPI, Spark. The team sits in Paris. Salary: EUR 53k per year.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "PeakCloud",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": "EUR 53k",
+   "skills": [
+    "Kafka",
+    "AWS",
+    "FastAPI",
+    "Spark"
+   ]
+  }
+ },
+ {
+  "text": "Backend Developer wanted at SwiftLogic. Work from our office in Paris. Must know SQL, PyTorch. Compensation EUR 34k.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "SwiftLogic",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": "EUR 34k",
+   "skills": [
+    "SQL",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Backend Developer, TrueApps, Madrid. 100% remote. Skills needed: Linux, PyTorch, Git, Python.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "TrueApps",
+   "location": "Madrid",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Linux",
+    "PyTorch",
+    "Git",
+    "Python"
+   ]
+  }
+ },
+ {
+  "text": "We are RedLabs, looking for a DevOps Engineer. The role is hybrid (office in Rome). Stack: Redis, PyTorch, PostgreSQL. Location: Rome.",
+  "gold": {
+   "title": "DevOps Engineer",
+   "company": "RedLabs",
+   "location": "Rome",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Redis",
+    "PyTorch",
+    "PostgreSQL"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Backend Developer, FreeWorks, Warsaw. Hybrid (office in warsaw). Skills needed: GraphQL, Terraform. Compensation EUR 50k.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "FreeWorks",
+   "location": "Warsaw",
+   "remote": "hybrid",
+   "salary": "EUR 50k",
+   "skills": [
+    "GraphQL",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "RedTech is hiring a DevOps Engineer in Paris. This is on-site in Paris. You will use Docker, SQL, Kafka. We offer EUR 50k annually.",
+  "gold": {
+   "title": "DevOps Engineer",
+   "company": "RedTech",
+   "location": "Paris",
+   "remote": "onsite",
+   "salary": "EUR 50k",
+   "skills": [
+    "Docker",
+    "SQL",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "We are RedData, looking for a Security Analyst. The role is on-site in Rome. Stack: Kafka, Spark, TypeScript. Location: Rome.",
+  "gold": {
+   "title": "Security Analyst",
+   "company": "RedData",
+   "location": "Rome",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Kafka",
+    "Spark",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "We are GreenData, looking for a Frontend Developer. The role is remote-first. Stack: PyTorch, GraphQL, AWS. Location: Madrid. Pay range EUR 41k-53k.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "GreenData",
+   "location": "Madrid",
+   "remote": "remote",
+   "salary": "EUR 41k-53k",
+   "skills": [
+    "PyTorch",
+    "GraphQL",
+    "AWS"
+   ]
+  }
+ },
+ {
+  "text": "ClearApps is hiring a DevOps Engineer in Lisbon. This is from our office in Lisbon. You will use Terraform, Go, CI/CD. We offer EUR 81k annually.",
+  "gold": {
+   "title": "DevOps Engineer",
+   "company": "ClearApps",
+   "location": "Lisbon",
+   "remote": "onsite",
+   "salary": "EUR 81k",
+   "skills": [
+    "Terraform",
+    "Go",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "Support Engineer wanted at GreenLabs. Work a hybrid role in Berlin. Must know Git, Terraform. Salary: EUR 42k per year.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "GreenLabs",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "salary": "EUR 42k",
+   "skills": [
+    "Git",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "GoldenWare is hiring a Security Analyst in Madrid. This is fully remote. You will use GraphQL, FastAPI. Pay range EUR 53k-68k.",
+  "gold": {
+   "title": "Security Analyst",
+   "company": "GoldenWare",
+   "location": "Madrid",
+   "remote": "remote",
+   "salary": "EUR 53k-68k",
+   "skills": [
+    "GraphQL",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "Backend Developer wanted at PrimeData. Work 100% remote. Must know Python, Linux.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "PrimeData",
+   "location": "Prague",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Python",
+    "Linux"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Backend Developer, RedSoft, Amsterdam. Remote-first. Skills needed: PostgreSQL, Kubernetes.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "RedSoft",
+   "location": "Amsterdam",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "PostgreSQL",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "Data Analyst wanted at SilverTech. Work from our office in Dublin. Must know PyTorch, PostgreSQL, Git, Rust.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "SilverTech",
+   "location": "Dublin",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "PyTorch",
+    "PostgreSQL",
+    "Git",
+    "Rust"
+   ]
+  }
+ },
+ {
+  "text": "BoldLogic is hiring a Backend Developer in Lisbon. This is fully remote. You will use Redis, AWS, Python. Salary: EUR 40k per year.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "BoldLogic",
+   "location": "Lisbon",
+   "remote": "remote",
+   "salary": "EUR 40k",
+   "skills": [
+    "Redis",
+    "AWS",
+    "Python"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: QA Engineer, PeakApps, Amsterdam. On-site in amsterdam. Skills needed: SQL, Rust. Salary: EUR 81k per year.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "PeakApps",
+   "location": "Amsterdam",
+   "remote": "onsite",
+   "salary": "EUR 81k",
+   "skills": [
+    "SQL",
+    "Rust"
+   ]
+  }
+ },
+ {
+  "text": "OpenTech is hiring a ML Engineer in Turin. This is a hybrid role in Turin. You will use Go, TypeScript.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "OpenTech",
+   "location": "Turin",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Go",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: DevOps Engineer, PeakWare, Madrid. On-site in madrid. Skills needed: Linux, SQL, Redis. Pay range EUR 75k-85k.",
+  "gold": {
+   "title": "DevOps Engineer",
+   "company": "PeakWare",
+   "location": "Madrid",
+   "remote": "onsite",
+   "salary": "EUR 75k-85k",
+   "skills": [
+    "Linux",
+    "SQL",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "We are PeakApps, looking for a DevOps Engineer. The role is on site in Amsterdam. Stack: SQL, Redis. Location: Amsterdam.",
+  "gold": {
+   "title": "DevOps Engineer",
+   "company": "PeakApps",
+   "location": "Amsterdam",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "SQL",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "PeakCloud is hiring a Data Analyst in Turin. This is on site in Turin. You will use SQL, Rust.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "PeakCloud",
+   "location": "Turin",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "SQL",
+    "Rust"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Product Manager, TrueSystems, Prague. Hybrid (office in prague). Skills needed: Git, PostgreSQL, GraphQL, Terraform. We offer EUR 72k annually.",
+  "gold": {
+   "title": "Product Manager",
+   "company": "TrueSystems",
+   "location": "Prague",
+   "remote": "hybrid",
+   "salary": "EUR 72k",
+   "skills": [
+    "Git",
+    "PostgreSQL",
+    "GraphQL",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "Join NextWorks as a Backend Developer (remote-first). Day to day: Terraform, Spark, CI/CD. The team sits in Milan.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "NextWorks",
+   "location": "Milan",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Terraform",
+    "Spark",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "PeakSystems is hiring a Data Analyst in Turin. This is a hybrid role in Turin. You will use Docker, Spark, Go. Pay range EUR 32k-38k.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "PeakSystems",
+   "location": "Turin",
+   "remote": "hybrid",
+   "salary": "EUR 32k-38k",
+   "skills": [
+    "Docker",
+    "Spark",
+    "Go"
+   ]
+  }
+ },
+ {
+  "text": "We are TrueTech, looking for a Data Analyst. The role is remote-first. Stack: React, Python, Docker, Kubernetes. Location: Milan. Compensation EUR 86k.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "TrueTech",
+   "location": "Milan",
+   "remote": "remote",
+   "salary": "EUR 86k",
+   "skills": [
+    "React",
+    "Python",
+    "Docker",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: QA Engineer, SwiftSystems, Prague. Hybrid, based in prague. Skills needed: GraphQL, PyTorch, Spark. Pay range EUR 62k-82k.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "SwiftSystems",
+   "location": "Prague",
+   "remote": "hybrid",
+   "salary": "EUR 62k-82k",
+   "skills": [
+    "GraphQL",
+    "PyTorch",
+    "Spark"
+   ]
+  }
+ },
+ {
+  "text": "Join BrightApps as a Data Engineer (a hybrid role in Berlin). Day to day: AWS, TypeScript. The team sits in Berlin. Compensation EUR 70k.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "BrightApps",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "salary": "EUR 70k",
+   "skills": [
+    "AWS",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Data Analyst, GoldenData, Vienna. On site in vienna. Skills needed: Spark, Rust, Go. Compensation EUR 86k.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "GoldenData",
+   "location": "Vienna",
+   "remote": "onsite",
+   "salary": "EUR 86k",
+   "skills": [
+    "Spark",
+    "Rust",
+    "Go"
+   ]
+  }
+ },
+ {
+  "text": "Join PeakCloud as a Frontend Developer (hybrid (office in Paris)). Day to day: FastAPI, Linux. The team sits in Paris.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "PeakCloud",
+   "location": "Paris",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "FastAPI",
+    "Linux"
+   ]
+  }
+ },
+ {
+  "text": "We are SwiftWorks, looking for a Security Analyst. The role is from our office in Warsaw. Stack: PyTorch, Git, Linux, Python. Location: Warsaw.",
+  "gold": {
+   "title": "Security Analyst",
+   "company": "SwiftWorks",
+   "location": "Warsaw",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "PyTorch",
+    "Git",
+    "Linux",
+    "Python"
+   ]
+  }
+ },
+ {
+  "text": "SilverData is hiring a Security Analyst in Dublin. This is a hybrid role in Dublin. You will use FastAPI, SQL, React, Kafka. Salary: EUR 71k per year.",
+  "gold": {
+   "title": "Security Analyst",
+   "company": "SilverData",
+   "location": "Dublin",
+   "remote": "hybrid",
+   "salary": "EUR 71k",
+   "skills": [
+    "FastAPI",
+    "SQL",
+    "React",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "QA Engineer wanted at NovaApps. Work on site in Madrid. Must know Rust, Terraform, PostgreSQL. Pay range EUR 67k-76k.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "NovaApps",
+   "location": "Madrid",
+   "remote": "onsite",
+   "salary": "EUR 67k-76k",
+   "skills": [
+    "Rust",
+    "Terraform",
+    "PostgreSQL"
+   ]
+  }
+ },
+ {
+  "text": "ML Engineer wanted at FreeWorks. Work on site in Milan. Must know Spark, Kubernetes. We offer EUR 39k annually.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "FreeWorks",
+   "location": "Milan",
+   "remote": "onsite",
+   "salary": "EUR 39k",
+   "skills": [
+    "Spark",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "NovaLabs is hiring a Mobile Developer in Vienna. This is hybrid (office in Vienna). You will use CI/CD, Spark, Go, Kafka. Salary: EUR 87k per year.",
+  "gold": {
+   "title": "Mobile Developer",
+   "company": "NovaLabs",
+   "location": "Vienna",
+   "remote": "hybrid",
+   "salary": "EUR 87k",
+   "skills": [
+    "CI/CD",
+    "Spark",
+    "Go",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "We are NovaLogic, looking for a ML Engineer. The role is on-site in Berlin. Stack: Python, Rust. Location: Berlin. We offer EUR 42k annually.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "NovaLogic",
+   "location": "Berlin",
+   "remote": "onsite",
+   "salary": "EUR 42k",
+   "skills": [
+    "Python",
+    "Rust"
+   ]
+  }
+ },
+ {
+  "text": "BoldApps is hiring a ML Engineer in Vienna. This is hybrid, based in Vienna. You will use SQL, Kafka, Rust. We offer EUR 84k annually.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "BoldApps",
+   "location": "Vienna",
+   "remote": "hybrid",
+   "salary": "EUR 84k",
+   "skills": [
+    "SQL",
+    "Kafka",
+    "Rust"
+   ]
+  }
+ },
+ {
+  "text": "DevOps Engineer wanted at NextWorks. Work hybrid, based in Rome. Must know SQL, Kubernetes, Linux, PyTorch.",
+  "gold": {
+   "title": "DevOps Engineer",
+   "company": "NextWorks",
+   "location": "Rome",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "SQL",
+    "Kubernetes",
+    "Linux",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "We are BoldTech, looking for a Frontend Developer. The role is fully remote. Stack: Go, Python. Location: Madrid. Pay range EUR 87k-99k.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "BoldTech",
+   "location": "Madrid",
+   "remote": "remote",
+   "salary": "EUR 87k-99k",
+   "skills": [
+    "Go",
+    "Python"
+   ]
+  }
+ },
+ {
+  "text": "TrueSoft is hiring a Product Manager in Lisbon. This is fully remote. You will use Rust, Kafka, CI/CD.",
+  "gold": {
+   "title": "Product Manager",
+   "company": "TrueSoft",
+   "location": "Lisbon",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Rust",
+    "Kafka",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "NovaLogic is hiring a Site Reliability Engineer in Berlin. This is remote-first. You will use Redis, CI/CD. Pay range EUR 88k-98k.",
+  "gold": {
+   "title": "Site Reliability Engineer",
+   "company": "NovaLogic",
+   "location": "Berlin",
+   "remote": "remote",
+   "salary": "EUR 88k-98k",
+   "skills": [
+    "Redis",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "NovaSystems is hiring a Data Analyst in Prague. This is from our office in Prague. You will use Python, GraphQL. Salary: EUR 74k per year.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "NovaSystems",
+   "location": "Prague",
+   "remote": "onsite",
+   "salary": "EUR 74k",
+   "skills": [
+    "Python",
+    "GraphQL"
+   ]
+  }
+ },
+ {
+  "text": "RedApps is hiring a QA Engineer in Berlin. This is 100% remote. You will use Redis, Kubernetes. Salary: EUR 43k per year.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "RedApps",
+   "location": "Berlin",
+   "remote": "remote",
+   "salary": "EUR 43k",
+   "skills": [
+    "Redis",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "Support Engineer wanted at RedData. Work on-site in Rome. Must know AWS, Git, Linux, Rust. Compensation EUR 31k.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "RedData",
+   "location": "Rome",
+   "remote": "onsite",
+   "salary": "EUR 31k",
+   "skills": [
+    "AWS",
+    "Git",
+    "Linux",
+    "Rust"
+   ]
+  }
+ },
+ {
+  "text": "Join BlueCloud as a QA Engineer (remote-first). Day to day: GraphQL, Python, PostgreSQL. The team sits in Prague. Compensation EUR 63k.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "BlueCloud",
+   "location": "Prague",
+   "remote": "remote",
+   "salary": "EUR 63k",
+   "skills": [
+    "GraphQL",
+    "Python",
+    "PostgreSQL"
+   ]
+  }
+ },
+ {
+  "text": "Security Analyst wanted at BlueTech. Work fully remote. Must know Git, TypeScript, PostgreSQL, Python. Salary: EUR 48k per year.",
+  "gold": {
+   "title": "Security Analyst",
+   "company": "BlueTech",
+   "location": "Berlin",
+   "remote": "remote",
+   "salary": "EUR 48k",
+   "skills": [
+    "Git",
+    "TypeScript",
+    "PostgreSQL",
+    "Python"
+   ]
+  }
+ },
+ {
+  "text": "We are FreeSystems, looking for a Support Engineer. The role is from our office in Warsaw. Stack: FastAPI, Go, PyTorch, TypeScript. Location: Warsaw. We offer EUR 43k annually.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "FreeSystems",
+   "location": "Warsaw",
+   "remote": "onsite",
+   "salary": "EUR 43k",
+   "skills": [
+    "FastAPI",
+    "Go",
+    "PyTorch",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "GreenSystems is hiring a Support Engineer in Warsaw. This is fully remote. You will use Linux, FastAPI, Kubernetes, Redis.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "GreenSystems",
+   "location": "Warsaw",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Linux",
+    "FastAPI",
+    "Kubernetes",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "We are BoldLabs, looking for a QA Engineer. The role is a hybrid role in Berlin. Stack: Rust, Go, TypeScript. Location: Berlin. We offer EUR 86k annually.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "BoldLabs",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "salary": "EUR 86k",
+   "skills": [
+    "Rust",
+    "Go",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "We are BlueCloud, looking for a Security Analyst. The role is fully remote. Stack: Rust, Linux, TypeScript. Location: Lisbon.",
+  "gold": {
+   "title": "Security Analyst",
+   "company": "BlueCloud",
+   "location": "Lisbon",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Rust",
+    "Linux",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "We are SilverCloud, looking for a Support Engineer. The role is fully remote. Stack: AWS, PyTorch, Git, React. Location: Dublin.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "SilverCloud",
+   "location": "Dublin",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "AWS",
+    "PyTorch",
+    "Git",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "Join TrueApps as a Data Engineer (on-site in Lisbon). Day to day: AWS, PyTorch, Kubernetes. The team sits in Lisbon. Pay range EUR 72k-80k.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "TrueApps",
+   "location": "Lisbon",
+   "remote": "onsite",
+   "salary": "EUR 72k-80k",
+   "skills": [
+    "AWS",
+    "PyTorch",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "SilverWorks is hiring a Frontend Developer in Warsaw. This is a hybrid role in Warsaw. You will use AWS, Kubernetes, CI/CD. We offer EUR 86k annually.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "SilverWorks",
+   "location": "Warsaw",
+   "remote": "hybrid",
+   "salary": "EUR 86k",
+   "skills": [
+    "AWS",
+    "Kubernetes",
+    "CI/CD"
+   ]
+  }
+ },
+ {
+  "text": "We are NovaLogic, looking for a Product Manager. The role is on site in Warsaw. Stack: Git, Spark, Python, React. Location: Warsaw. Salary: EUR 77k per year.",
+  "gold": {
+   "title": "Product Manager",
+   "company": "NovaLogic",
+   "location": "Warsaw",
+   "remote": "onsite",
+   "salary": "EUR 77k",
+   "skills": [
+    "Git",
+    "Spark",
+    "Python",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "Join BoldApps as a Security Analyst (remote-first). Day to day: CI/CD, Terraform. The team sits in Warsaw. We offer EUR 71k annually.",
+  "gold": {
+   "title": "Security Analyst",
+   "company": "BoldApps",
+   "location": "Warsaw",
+   "remote": "remote",
+   "salary": "EUR 71k",
+   "skills": [
+    "CI/CD",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "text": "TrueData is hiring a Mobile Developer in Warsaw. This is from our office in Warsaw. You will use Redis, TypeScript. We offer EUR 57k annually.",
+  "gold": {
+   "title": "Mobile Developer",
+   "company": "TrueData",
+   "location": "Warsaw",
+   "remote": "onsite",
+   "salary": "EUR 57k",
+   "skills": [
+    "Redis",
+    "TypeScript"
+   ]
+  }
+ },
+ {
+  "text": "BoldTech is hiring a Mobile Developer in Dublin. This is on site in Dublin. You will use Python, Redis, Kafka.",
+  "gold": {
+   "title": "Mobile Developer",
+   "company": "BoldTech",
+   "location": "Dublin",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Python",
+    "Redis",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "We are BlueData, looking for a Data Engineer. The role is on site in Berlin. Stack: Go, FastAPI. Location: Berlin.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "BlueData",
+   "location": "Berlin",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Go",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "We are FreeTech, looking for a Backend Developer. The role is hybrid (office in Dublin). Stack: PostgreSQL, Spark, AWS. Location: Dublin.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "FreeTech",
+   "location": "Dublin",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "PostgreSQL",
+    "Spark",
+    "AWS"
+   ]
+  }
+ },
+ {
+  "text": "Join PeakTech as a Data Analyst (remote-first). Day to day: SQL, PyTorch, CI/CD, Redis. The team sits in Warsaw. We offer EUR 30k annually.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "PeakTech",
+   "location": "Warsaw",
+   "remote": "remote",
+   "salary": "EUR 30k",
+   "skills": [
+    "SQL",
+    "PyTorch",
+    "CI/CD",
+    "Redis"
+   ]
+  }
+ },
+ {
+  "text": "We are OpenApps, looking for a Frontend Developer. The role is from our office in Rome. Stack: Redis, Go, Terraform, GraphQL. Location: Rome. Salary: EUR 40k per year.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "OpenApps",
+   "location": "Rome",
+   "remote": "onsite",
+   "salary": "EUR 40k",
+   "skills": [
+    "Redis",
+    "Go",
+    "Terraform",
+    "GraphQL"
+   ]
+  }
+ },
+ {
+  "text": "Join FreeTech as a Site Reliability Engineer (from our office in Berlin). Day to day: PostgreSQL, Spark, Git, React. The team sits in Berlin.",
+  "gold": {
+   "title": "Site Reliability Engineer",
+   "company": "FreeTech",
+   "location": "Berlin",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "PostgreSQL",
+    "Spark",
+    "Git",
+    "React"
+   ]
+  }
+ },
+ {
+  "text": "We are OpenSoft, looking for a Frontend Developer. The role is hybrid (office in Warsaw). Stack: PostgreSQL, TypeScript, Kafka. Location: Warsaw. Compensation EUR 76k.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "OpenSoft",
+   "location": "Warsaw",
+   "remote": "hybrid",
+   "salary": "EUR 76k",
+   "skills": [
+    "PostgreSQL",
+    "TypeScript",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "ClearCloud is hiring a Support Engineer in Amsterdam. This is hybrid (office in Amsterdam). You will use Docker, FastAPI, React, Git.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "ClearCloud",
+   "location": "Amsterdam",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "Docker",
+    "FastAPI",
+    "React",
+    "Git"
+   ]
+  }
+ },
+ {
+  "text": "QA Engineer wanted at RedApps. Work remote-first. Must know CI/CD, Python, GraphQL, AWS.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "RedApps",
+   "location": "Turin",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "CI/CD",
+    "Python",
+    "GraphQL",
+    "AWS"
+   ]
+  }
+ },
+ {
+  "text": "We are BrightApps, looking for a Data Analyst. The role is on-site in Prague. Stack: Spark, FastAPI. Location: Prague.",
+  "gold": {
+   "title": "Data Analyst",
+   "company": "BrightApps",
+   "location": "Prague",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "Spark",
+    "FastAPI"
+   ]
+  }
+ },
+ {
+  "text": "PeakTech is hiring a ML Engineer in Prague. This is 100% remote. You will use Rust, Git.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "PeakTech",
+   "location": "Prague",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "Rust",
+    "Git"
+   ]
+  }
+ },
+ {
+  "text": "We are NextSystems, looking for a Data Engineer. The role is a hybrid role in Rome. Stack: React, Kafka. Location: Rome. We offer EUR 33k annually.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "NextSystems",
+   "location": "Rome",
+   "remote": "hybrid",
+   "salary": "EUR 33k",
+   "skills": [
+    "React",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "Support Engineer wanted at FreeSoft. Work 100% remote. Must know Python, TypeScript, Linux, Spark. We offer EUR 61k annually.",
+  "gold": {
+   "title": "Support Engineer",
+   "company": "FreeSoft",
+   "location": "Turin",
+   "remote": "remote",
+   "salary": "EUR 61k",
+   "skills": [
+    "Python",
+    "TypeScript",
+    "Linux",
+    "Spark"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Mobile Developer, BoldLogic, Rome. On site in rome. Skills needed: Python, GraphQL, SQL. Salary: EUR 89k per year.",
+  "gold": {
+   "title": "Mobile Developer",
+   "company": "BoldLogic",
+   "location": "Rome",
+   "remote": "onsite",
+   "salary": "EUR 89k",
+   "skills": [
+    "Python",
+    "GraphQL",
+    "SQL"
+   ]
+  }
+ },
+ {
+  "text": "ML Engineer wanted at FreeWare. Work on site in Milan. Must know React, Linux, Kubernetes.",
+  "gold": {
+   "title": "ML Engineer",
+   "company": "FreeWare",
+   "location": "Milan",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "React",
+    "Linux",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "Data Engineer wanted at TrueWare. Work from our office in Vienna. Must know Linux, PostgreSQL, PyTorch. Compensation EUR 82k.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "TrueWare",
+   "location": "Vienna",
+   "remote": "onsite",
+   "salary": "EUR 82k",
+   "skills": [
+    "Linux",
+    "PostgreSQL",
+    "PyTorch"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: QA Engineer, FreeLogic, Vienna. Hybrid (office in vienna). Skills needed: AWS, Kafka, Kubernetes. Pay range EUR 50k-64k.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "FreeLogic",
+   "location": "Vienna",
+   "remote": "hybrid",
+   "salary": "EUR 50k-64k",
+   "skills": [
+    "AWS",
+    "Kafka",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Product Manager, RedLabs, Warsaw. Remote-first. Skills needed: CI/CD, SQL, Redis, Git. We offer EUR 32k annually.",
+  "gold": {
+   "title": "Product Manager",
+   "company": "RedLabs",
+   "location": "Warsaw",
+   "remote": "remote",
+   "salary": "EUR 32k",
+   "skills": [
+    "CI/CD",
+    "SQL",
+    "Redis",
+    "Git"
+   ]
+  }
+ },
+ {
+  "text": "BlueTech is hiring a Data Engineer in Prague. This is hybrid (office in Prague). You will use GraphQL, Docker. Pay range EUR 72k-91k.",
+  "gold": {
+   "title": "Data Engineer",
+   "company": "BlueTech",
+   "location": "Prague",
+   "remote": "hybrid",
+   "salary": "EUR 72k-91k",
+   "skills": [
+    "GraphQL",
+    "Docker"
+   ]
+  }
+ },
+ {
+  "text": "Product Manager wanted at GoldenLabs. Work fully remote. Must know React, Git, Rust.",
+  "gold": {
+   "title": "Product Manager",
+   "company": "GoldenLabs",
+   "location": "Rome",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "React",
+    "Git",
+    "Rust"
+   ]
+  }
+ },
+ {
+  "text": "Join GoldenLogic as a Backend Developer (from our office in Lisbon). Day to day: CI/CD, SQL, Kafka, Go. The team sits in Lisbon.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "GoldenLogic",
+   "location": "Lisbon",
+   "remote": "onsite",
+   "salary": null,
+   "skills": [
+    "CI/CD",
+    "SQL",
+    "Kafka",
+    "Go"
+   ]
+  }
+ },
+ {
+  "text": "NextSystems is hiring a Backend Developer in Dublin. This is hybrid (office in Dublin). You will use React, Kafka, PostgreSQL, Kubernetes. Pay range EUR 60k-71k.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "NextSystems",
+   "location": "Dublin",
+   "remote": "hybrid",
+   "salary": "EUR 60k-71k",
+   "skills": [
+    "React",
+    "Kafka",
+    "PostgreSQL",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "We are BoldLabs, looking for a Backend Developer. The role is fully remote. Stack: AWS, Kubernetes. Location: Dublin.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "BoldLabs",
+   "location": "Dublin",
+   "remote": "remote",
+   "salary": null,
+   "skills": [
+    "AWS",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "NextWorks is hiring a Backend Developer in Lisbon. This is 100% remote. You will use React, Docker, Git, Kafka. Salary: EUR 89k per year.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "NextWorks",
+   "location": "Lisbon",
+   "remote": "remote",
+   "salary": "EUR 89k",
+   "skills": [
+    "React",
+    "Docker",
+    "Git",
+    "Kafka"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Backend Developer, NovaLabs, Dublin. 100% remote. Skills needed: Redis, Git. We offer EUR 68k annually.",
+  "gold": {
+   "title": "Backend Developer",
+   "company": "NovaLabs",
+   "location": "Dublin",
+   "remote": "remote",
+   "salary": "EUR 68k",
+   "skills": [
+    "Redis",
+    "Git"
+   ]
+  }
+ },
+ {
+  "text": "Join BlueCloud as a QA Engineer (remote-first). Day to day: TypeScript, React, Kubernetes. The team sits in Prague. We offer EUR 71k annually.",
+  "gold": {
+   "title": "QA Engineer",
+   "company": "BlueCloud",
+   "location": "Prague",
+   "remote": "remote",
+   "salary": "EUR 71k",
+   "skills": [
+    "TypeScript",
+    "React",
+    "Kubernetes"
+   ]
+  }
+ },
+ {
+  "text": "Hiring: Frontend Developer, PeakWare, Prague. A hybrid role in prague. Skills needed: SQL, Linux, Python.",
+  "gold": {
+   "title": "Frontend Developer",
+   "company": "PeakWare",
+   "location": "Prague",
+   "remote": "hybrid",
+   "salary": null,
+   "skills": [
+    "SQL",
+    "Linux",
+    "Python"
+   ]
+  }
+ },
+ {
+  "text": "Join ClearApps as a Product Manager (a hybrid role in Berlin). Day to day: Redis, Terraform, Spark, Git. The team sits in Berlin. Compensation EUR 50k.",
+  "gold": {
+   "title": "Product Manager",
+   "company": "ClearApps",
+   "location": "Berlin",
+   "remote": "hybrid",
+   "salary": "EUR 50k",
+   "skills": [
+    "Redis",
+    "Terraform",
+    "Spark",
+    "Git"
+   ]
+  }
+ }
+]

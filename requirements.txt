@@ -1,0 +1,6 @@
+pydantic>=2.0
+pytest>=8.0
+# Only for training/eval locally (not needed for tests or CI):
+# torch>=2.2
+# transformers>=4.45
+# peft>=0.13
