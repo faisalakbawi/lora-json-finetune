@@ -1,0 +1,14 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: committed results present and parse
+        run: python -c "import json; [print(f, json.load(open(f))['metrics']['schema_valid_rate']) for f in ('results/eval_base.json','results/eval_finetuned.json')]"
